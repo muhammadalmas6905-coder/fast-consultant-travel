@@ -1,74 +1,334 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Fast Consultant Travel and Tours — Preview</title>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Fast Consultant Travel and Tours</title>
+<meta name="claude:search" content="A bright travel and visa consultancy website with destination search, a trip planner with boarding pass summary, a document checklist, application steps, FAQ and WhatsApp enquiry buttons.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box;margin:0}body{font-family:Arial,Helvetica,sans-serif;background:linear-gradient(180deg,#fff7e6,#ffe9c9 40%,#fff);color:#123;overflow-x:hidden}
-.wrap{max-width:1180px;margin:auto;padding:18px}
-.top{display:flex;justify-content:space-between;align-items:center;gap:12px}.brand{font-weight:900;font-size:clamp(20px,5vw,34px);color:#0b4ea2}.brand span{color:#e11d2e}
-.chip{background:#e11d2e;color:#fff;font-weight:900;padding:7px 12px;border-radius:999px;font-size:12px;letter-spacing:.12em}
-.hero{position:relative;margin-top:16px;border-radius:28px;overflow:hidden;min-height:520px;background:url(assets/hero.webp) center/cover;box-shadow:0 18px 40px #0003}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#7dd3fc55,transparent 35%,#0b2a5bcc)}
-.hero-in{position:relative;z-index:2;padding:34px 22px;color:#fff;text-align:center}
-.hero small{font-weight:900;letter-spacing:.25em}.hero h1{font-size:clamp(44px,11vw,104px);line-height:.92;font-weight:900;text-shadow:0 4px 0 #0b4ea2,0 10px 24px #0008}
-.hero h1 em{color:#ffd23f;font-style:normal}.hero p{font-weight:700;margin:14px auto;max-width:620px}
-.ribbon{height:14px;background:repeating-linear-gradient(90deg,#e11d2e 0 60px,#ffd23f 60px 120px,#0b4ea2 120px 180px);border-radius:999px;margin:22px 0}
-h2{font-size:clamp(30px,7vw,54px);font-weight:900;color:#0b4ea2}h2 span{color:#e11d2e}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:18px}
-.poster{position:relative;border-radius:24px;overflow:hidden;background:#fff;box-shadow:0 14px 30px #0003;border:3px solid #fff;min-height:430px;display:flex;flex-direction:column}
-.poster img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.poster::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#38bdf866,transparent 30%,transparent 55%,#fffffff2 82%)}
-.p-in{position:relative;z-index:2;padding:16px;display:flex;flex-direction:column;flex:1}
-.fc{align-self:center;background:#ffffffdd;color:#0b4ea2;font-weight:900;border-radius:999px;padding:6px 12px;font-size:12px;box-shadow:0 4px 12px #0003}
-.fc b{color:#e11d2e}.explore{margin-top:12px;text-align:center;color:#fff;font-weight:900;font-size:22px;text-shadow:0 2px 8px #0009}
-.dest{text-align:center;font-size:clamp(42px,11vw,56px);line-height:.95;font-weight:900;color:var(--c);-webkit-text-stroke:1.5px #fff;text-shadow:0 3px 0 #fff,0 8px 18px #0007}
-.tag{text-align:center;color:#fff;font-weight:800;text-shadow:0 2px 8px #000a;margin-top:6px}
-.spacer{flex:1}.feats{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
-.feat{background:#ffffffe8;border-radius:14px;padding:8px 4px;text-align:center;font-size:11px;font-weight:900;color:#0b4ea2;box-shadow:0 4px 10px #0002}
-.feat i{display:block;font-style:normal;font-size:18px}
-.discover{margin-top:10px;display:block;text-align:center;background:linear-gradient(90deg,#0b4ea2,#2196f3);color:#fff;text-decoration:none;font-weight:900;padding:13px;border-radius:999px;box-shadow:0 8px 18px #0b4ea266}
-.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:16px}
-.card{background:#fff;border-radius:20px;padding:18px;box-shadow:0 10px 24px #0002;border-top:6px solid #ffd23f}.card b{color:#0b4ea2;font-size:19px}
-.form{background:linear-gradient(135deg,#0b4ea2,#e11d2e);color:#fff;border-radius:28px;padding:24px;margin:26px 0}
-input,select{width:100%;padding:13px;border:0;border-radius:14px;margin-top:10px;font-size:16px}
-button{width:100%;margin-top:12px;padding:15px;border:0;border-radius:999px;background:#ffd23f;font-weight:900;font-size:17px;cursor:pointer}
-.note{background:#fff;border:2px dashed #e11d2e;border-radius:18px;padding:16px;font-weight:700}
-.bar{position:fixed;left:12px;right:12px;bottom:12px;display:grid;grid-template-columns:1fr 1fr;gap:10px;z-index:9}
-.bar a{text-align:center;padding:15px;border-radius:999px;color:#fff;text-decoration:none;font-weight:900;background:#0b4ea2;box-shadow:0 10px 24px #0005}.bar a:last-child{background:#25d366}
-footer{padding:24px 18px 96px;text-align:center;font-weight:700;color:#555}
-@media(max-width:380px){.grid{grid-template-columns:1fr}.hero{min-height:470px}}
-</style></head><body><div class="wrap">
-<div class="top"><div class="brand">FAST <span>CONSULTANT</span></div><div class="chip">PREVIEW</div></div>
-<section class="hero"><div class="hero-in"><small>TRAVEL AND TOURS</small><h1>EXPLORE<br><em>THE WORLD</em><br>BEAUTIFULLY</h1><p>Visa, flights, hotels, Umrah and tours — planned with care, one tap away.</p></div></section>
-<div class="ribbon"></div>
-<h2>Explore <span>Destinations</span></h2>
+:root{--ink:#15134f;--blue:#2b3cff;--coral:#ff5634;--sun:#ffc91f;--mint:#0fbf91;--soft:#f3f5ff;color-scheme:light;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(80px + env(safe-area-inset-top,0px))}
+body{background:#fff;color:var(--ink);font:16px/1.6 'DM Sans',system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3,.brand{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.05;letter-spacing:-.02em}
+h1{font-size:clamp(3rem,9vw,6.4rem);font-weight:800}
+h2{font-size:clamp(2rem,5vw,3.4rem);margin-bottom:12px}
+a{color:inherit}
+.wrap{width:min(1120px,100% - 32px);margin:auto}
+section{padding:72px 0}
+header{position:sticky;top:env(safe-area-inset-top,0);z-index:20;background:#fffffff0;backdrop-filter:blur(10px);transition:transform .3s;border-bottom:2px solid var(--soft)}
+header.hide{transform:translateY(-110%)}
+header:focus-within{transform:none}
+nav{display:flex;align-items:center;gap:22px;padding:12px 0}
+.brand{font-size:1.25rem;font-weight:800;text-decoration:none;margin-right:auto}
+.brand b{background:var(--coral);color:#fff;border-radius:50%;padding:4px 9px;margin-right:8px}
+nav .l{text-decoration:none;font-weight:700}
+.btn{display:inline-block;border:2px solid var(--ink);border-radius:99px;padding:11px 22px;font:700 1rem 'DM Sans',sans-serif;background:var(--sun);color:var(--ink);cursor:pointer;text-decoration:none;box-shadow:4px 4px 0 var(--ink);transition:transform .15s,box-shadow .15s;text-align:center}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
+.btn:active{transform:translate(3px,3px);box-shadow:0 0 0 var(--ink)}
+.wa{background:var(--mint)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.hero{display:grid;grid-template-columns:1.4fr 1fr;gap:32px;align-items:center;padding:56px 0}
+.grad{background:linear-gradient(90deg,var(--blue),var(--coral),#d61f8c,var(--blue));background-size:300%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:g 7s linear infinite}
+@keyframes g{to{background-position:300%}}
+.search{position:relative;margin-top:24px}
+input,select{width:100%;font:500 1.05rem 'DM Sans',sans-serif;color:var(--ink);background:#fff;border:2px solid var(--ink);border-radius:16px;padding:14px 16px}
+.search input{box-shadow:6px 6px 0 var(--blue)}
+#results{position:absolute;z-index:5;left:0;right:0;top:calc(100% + 12px);background:#fff;border:2px solid var(--ink);border-radius:16px;overflow:auto;max-height:260px;list-style:none;padding:6px}
+#results button{width:100%;border:0;background:none;color:var(--ink);font:500 1rem 'DM Sans',sans-serif;text-align:left;padding:10px 12px;border-radius:10px;cursor:pointer}
+#results button:hover,#results button:focus{background:var(--soft)}
+.orbit{aspect-ratio:1;border-radius:50%;background:var(--blue);position:relative;width:min(340px,100%);margin:auto}
+.orbit:before,.orbit:after{content:"";position:absolute;inset:12% 30%;border:2px solid #fff8;border-radius:50%}
+.orbit:after{inset:32% 6%}
+.plane{position:absolute;inset:-14px;animation:spin 12s linear infinite}
+.plane span{position:absolute;top:0;left:50%;font-size:3rem;color:var(--coral)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.stamp{position:absolute;border:3px double currentColor;border-radius:12px;background:#fff;padding:8px 14px;font-weight:700;transform:rotate(-9deg);animation:bob 4s ease-in-out infinite alternate}
+@keyframes bob{to{translate:0 -14px}}
+.marquee{background:var(--ink);color:#fff;overflow:hidden;white-space:nowrap;transform:rotate(-1.5deg) scale(1.02);padding:14px 0;font:800 1.7rem 'Bricolage Grotesque',sans-serif}
+.marquee div{display:inline-block;animation:m 28s linear infinite}
+.marquee:hover div{animation-play-state:paused}
+@keyframes m{to{transform:translateX(-50%)}}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 24px}
+.chips button{border:2px solid var(--ink);background:#fff;color:var(--ink);border-radius:99px;padding:7px 16px;font-weight:700;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--ink);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.card{border:2px solid var(--ink);border-radius:22px;background:var(--c);color:#fff;padding:20px;min-height:230px;display:flex;flex-direction:column;text-align:left;cursor:pointer;font:inherit;transition:transform .25s,border-radius .25s;animation:pop .4s backwards}
+.card:hover,.card:focus-visible{transform:rotate(-2deg) translateY(-8px);border-radius:60px 22px}
+.card em{font:800 4.2rem/1 'Bricolage Grotesque',sans-serif;opacity:.9}
+.card strong{font:800 1.6rem 'Bricolage Grotesque',sans-serif;margin-top:auto}
+.card.y{color:var(--ink)}
+@keyframes pop{from{opacity:0;transform:scale(.9)}}
+.band{background:var(--soft)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}
+label{display:block;font-weight:700;margin:14px 0 6px}
+.count{display:flex;align-items:center;gap:16px}
+.count button{width:46px;height:46px;padding:0}
+.count output{font-size:1.6rem;font-weight:700;min-width:28px;text-align:center}
+.pass{background:#fff;border:2px solid var(--ink);border-radius:24px;overflow:hidden;box-shadow:10px 10px 0 var(--coral)}
+.pass h3{background:var(--blue);color:#fff;padding:18px 24px;font-size:1.4rem}
+.pass dl{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:24px}
+.pass dd{font:800 1.4rem 'Bricolage Grotesque',sans-serif}
+.tear{border-top:3px dashed var(--ink);padding:20px 24px}
+.tear .btn{width:100%}
+.flip{animation:pop .35s}
+progress{width:100%;height:18px;border:0;border-radius:99px;overflow:hidden;background:#fff;accent-color:var(--mint)}
+progress::-webkit-progress-bar{background:#fff}
+progress::-webkit-progress-value{background:var(--mint);transition:width .4s}
+.check label{display:flex;gap:12px;align-items:center;background:#fff;border:2px solid var(--ink);border-radius:14px;padding:12px 16px;margin:10px 0;cursor:pointer;font-weight:500}
+.check input{width:22px;height:22px;flex:none;accent-color:var(--mint)}
+.check label:has(:checked){background:#d9fbf0;text-decoration:line-through}
+ol{list-style:none;padding:0;counter-reset:s;border-left:4px dashed var(--blue);margin-left:22px}
+li.step{counter-increment:s;padding:0 0 30px 40px;position:relative;opacity:.25;transform:translateX(30px);transition:.5s}
+li.step.on{opacity:1;transform:none}
+li.step:before{content:counter(s);position:absolute;left:-24px;width:44px;height:44px;border-radius:50%;background:var(--sun);border:2px solid var(--ink);display:grid;place-items:center;font-weight:700}
+details{border-bottom:2px solid var(--ink);padding:16px 0}
+summary{font-weight:700;font-size:1.15rem;cursor:pointer}
+details p{padding-top:8px}
+.cta{background:var(--coral);text-align:center}
+footer{background:var(--ink);color:#fff;padding:48px 0 110px}
+footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+.float{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:30;border-radius:99px}
+.sticky{display:none}
+#toast{position:fixed;left:16px;right:16px;bottom:100px;margin:auto;max-width:440px;background:var(--ink);color:#fff;padding:14px 18px;border-radius:14px;z-index:40}
+#toast:empty{display:none}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 12px}
+.tabs button{flex:none;border:2px solid var(--ink);background:#fff;color:var(--ink);border-radius:99px;padding:10px 18px;font:700 1rem 'DM Sans',sans-serif;cursor:pointer;transition:.2s}
+.tabs button[aria-selected=true]{background:var(--blue);color:#fff;transform:translateY(-3px);box-shadow:0 4px 0 var(--ink)}
+.book{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px;align-items:start}
+.form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 14px;animation:pop .35s}
+.form[hidden]{display:none}
+.form input,.form select{min-width:0}
+.wide{grid-column:1/-1}
+.book .pass{position:sticky;top:90px}
+.book .pass dd{font-size:1.05rem;overflow-wrap:anywhere}
+.people{border:2px solid var(--ink);border-radius:24px;padding:24px;background:#fff;box-shadow:8px 8px 0 var(--c);transition:transform .25s}
+.people:hover{transform:translateY(-6px) rotate(-.6deg)}
+.photo{aspect-ratio:4/5;max-width:300px;margin:0 auto 18px;border-radius:150px 150px 24px 24px;border:6px solid #fff;outline:3px dashed var(--c);display:grid;place-items:center;text-align:center;overflow:hidden;background:linear-gradient(135deg,#e5e8ff,#ffe9e3,#fff3c4,#e5e8ff);background-size:300%;animation:g 8s linear infinite;font-weight:700;padding:0}
+.photo img{width:100%;height:100%;object-fit:cover}
+.photo img:not([hidden])+figcaption{display:none}
+.row{display:flex;flex-wrap:wrap;gap:14px;margin-top:16px}
+@media(max-width:1060px){nav .l{display:none}}
+@media(max-width:760px){
+.book{grid-template-columns:minmax(0,1fr)}
+.book .pass{position:static}
+.hero,.two{grid-template-columns:1fr}
+nav .l,.float{display:none}
+.orbit{width:240px}
+.sticky{display:grid;grid-template-columns:1fr 1fr;gap:12px;position:fixed;bottom:0;left:0;right:0;background:#fff;padding:10px 14px calc(12px + env(safe-area-inset-bottom,0px));border-top:2px solid var(--ink);z-index:30}
+section{padding:52px 0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header id="head"><nav class="wrap" aria-label="Main">
+<a class="brand" href="#top"><b aria-hidden="true">✈</b>Fast Consultant</a>
+<a class="l" href="#book">Book</a><a class="l" href="#places">Destinations</a><a class="l" href="#ceo">Our CEO</a><a class="l" href="#contact">Contact</a><a class="l" href="#plan">Visa planner</a><a class="l" href="#docs">Documents</a><a class="l" href="#faq">FAQ</a>
+<a class="btn wa" data-wa>Apply</a>
+</nav></header>
+<main id="top">
+<div class="wrap hero">
+<div>
+<h1>Pack the dream. <span class="grad">We’ll sort the papers.</span></h1>
+<p style="font-size:1.2rem;margin-top:16px">Fast Consultant Travel and Tours helps you plan your visa application and your trip, one clear step at a time.</p>
+<div class="search">
+<label for="q">Where to next?</label>
+<input id="q" placeholder="Try Japan, Turkey or Europe" autocomplete="off" aria-controls="results">
+<ul id="results" aria-label="Matching destinations" hidden></ul>
+</div>
+</div>
+<div class="orbit" aria-hidden="true"><div class="plane"><span>✈</span></div>
+<span class="stamp" style="top:12%;left:-4%;color:#c92f12">Passport ready</span>
+<span class="stamp" style="bottom:14%;right:-4%;color:#08775a;animation-delay:1s">Bags packed</span></div>
+</div>
+<section id="book" class="band"><div class="wrap">
+<h2>Where can we help you go?</h2><p>Choose a service, fill in your plan and send it on WhatsApp.</p>
+<div class="tabs" id="tabs" role="tablist" aria-label="Services"></div>
+<div class="book"><div id="forms"></div>
+<div class="pass"><h3 id="bt"></h3><dl id="bs" aria-live="polite"></dl>
+<div class="tear"><label for="to">Send to</label><select id="to"><option value="923157855951">Moon Mirza, CEO</option><option value="923099832788">Memoona Sajjad, MD</option></select>
+<a class="btn wa" id="send" target="_blank" rel="noopener" style="margin-top:16px">Send enquiry on WhatsApp</a>
+<p style="font-size:.85rem;margin-top:12px">An enquiry is not a booking. Availability and price are confirmed separately.</p></div></div></div>
+</div></section>
+<div class="marquee" aria-hidden="true"><div id="mq"></div></div>
+
+<section id="places"><div class="wrap">
+<h2>Pick your next stamp</h2><p>Tap a destination to load it into the visa planner.</p>
+<div class="chips" id="chips"></div>
 <div class="grid" id="grid"></div>
-<div class="ribbon"></div>
-<h2>Our <span>Services</span></h2>
-<div class="svc" id="svc"></div>
-<section class="form"><h2 style="color:#fff">Book Appointment</h2>
-<input id="name" placeholder="Your name"><select id="need"><option>Visa guidance</option><option>Flight booking</option><option>Hotel booking</option><option>Umrah package</option><option>Tour package</option></select>
-<button onclick="send()">Send on WhatsApp</button></section>
-<div class="note">Honest promise: no visa outcome is promised. Appointment slots depend on embassy / visa-centre availability, insurance cover is confirmed before purchase, and hotels are subject to availability.</div>
-</div><footer>Fast Consultant Travel and Tours — Preview</footer>
-<div class="bar"><a href="tel:+923157855951">Call</a><a href="https://wa.me/923157855951" target="_blank" rel="noopener">WhatsApp</a></div>
+</div></section>
+
+<section id="plan" class="band"><div class="wrap two">
+<div>
+<h2>Build your trip pass</h2>
+<label for="country">Country</label><select id="country"></select>
+<label for="type">Visa type</label><select id="type"><option>Tourist</option><option>Business</option><option>Family visit</option><option>Student</option><option>Work</option></select>
+<label id="tl">Travellers</label>
+<div class="count" role="group" aria-labelledby="tl"><button class="btn" id="minus" aria-label="Remove traveller">−</button><output id="num" aria-live="polite">1</output><button class="btn" id="plus" aria-label="Add traveller">+</button></div>
+</div>
+<div class="pass" aria-live="polite"><h3>✈ Your trip pass</h3><dl id="sum"></dl>
+<div class="tear"><a class="btn wa" data-wa>Apply on WhatsApp</a><p style="margin-top:12px;font-size:.9rem">This is an enquiry summary, not a visa or an approval. Eligibility, fees and timing depend on the authority and your circumstances.</p></div></div>
+</div></section>
+
+<section id="docs"><div class="wrap two">
+<div><h2>Get your file ready</h2><p>A starting list for your visa type. Official requirements vary by country and nationality, so confirm them before you apply.</p>
+<p style="margin:24px 0 8px;font-weight:700" id="pt" aria-live="polite"></p><progress id="bar" max="100" value="0" aria-label="Documents ready"></progress></div>
+<div class="check" id="list"></div>
+</div></section>
+
+<section class="band"><div class="wrap two">
+<div><h2>From idea to departure</h2><p>The usual route. Some visas add or skip steps.</p></div>
+<ol>
+<li class="step"><h3>Tell us your plan</h3><p>Share your destination, purpose, dates and nationality.</p></li>
+<li class="step"><h3>Check the requirements</h3><p>Review what the official authority currently asks for.</p></li>
+<li class="step"><h3>Gather your documents</h3><p>Collect, scan and double-check each item.</p></li>
+<li class="step"><h3>Submit the application</h3><p>Online or in person, including biometrics or an interview if required.</p></li>
+<li class="step"><h3>Await the decision</h3><p>The authority alone decides and sets the timing.</p></li>
+<li class="step"><h3>Travel</h3><p>Check your visa details and entry rules before you fly.</p></li>
+</ol>
+</div></section>
+
+<section id="faq"><div class="wrap" style="max-width:780px">
+<h2>Good questions</h2>
+<details name="f"><summary>Can you guarantee my visa?</summary><p>No. Only the relevant government or embassy can approve or refuse an application.</p></details>
+<details name="f"><summary>How long will it take?</summary><p>It depends on the country, visa type, season and your case. Check the current official guidance and avoid non-refundable bookings until you have a decision.</p></details>
+<details name="f"><summary>What will it cost?</summary><p>Government fees and service charges are separate things. Ask us for a written breakdown before you pay.</p></details>
+<details name="f"><summary>What if I was refused before?</summary><p>Tell us, and declare it wherever the form asks. Keep the refusal letter so the stated reasons can be reviewed.</p></details>
+</div></section>
+
+<section id="ceo"><div class="wrap">
+<h2>Meet our leadership</h2>
+<div class="two" style="margin-top:24px">
+<article class="people" style="--c:var(--coral)">
+<!-- CEO PHOTO: add src="your-photo.jpg" and delete the word hidden -->
+<figure class="photo"><img alt="Moon Mirza, CEO" hidden><figcaption>📷<br>CEO photo coming soon</figcaption></figure>
+<h3 style="font-size:2rem">Moon Mirza</h3><p><strong>Chief Executive Officer</strong></p>
+<p style="margin-top:12px">Welcome to Fast Consultant Travel and Tours. Whether you are planning Umrah, a family visit, study, work or a holiday, bring us your questions. We want you to understand each step before you decide.</p>
+<div class="row"><a class="btn" href="tel:+923157855951">Call 0315-7855951</a><a class="btn wa" href="https://wa.me/923157855951" target="_blank" rel="noopener">WhatsApp</a></div></article>
+<article class="people" style="--c:var(--blue)">
+<!-- MD PHOTO: add src and delete hidden -->
+<figure class="photo"><img alt="Memoona Sajjad, MD" hidden><figcaption>📷<br>MD photo coming soon</figcaption></figure>
+<h3 style="font-size:2rem">Memoona Sajjad</h3><p><strong>Managing Director</strong></p>
+<div class="row"><a class="btn" href="tel:+923099832788">Call 0309-9832788</a><a class="btn wa" href="https://wa.me/923099832788" target="_blank" rel="noopener">WhatsApp</a></div></article>
+</div></div></section>
+<section id="contact" class="band"><div class="wrap two">
+<div><h2>Visit our office</h2><p style="font-size:1.25rem">Fazal Plaza, 1st Floor,<br>Dhulyan Chowk, Dinga</p><div class="row"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Fazal+Plaza+Dhulyan+Chowk+Dinga">Find on map</a></div></div>
+<div><h3>Moon Mirza, CEO</h3><div class="row"><a class="btn" href="tel:+923157855951">Call 0315-7855951</a><a class="btn wa" href="https://wa.me/923157855951" target="_blank" rel="noopener">WhatsApp CEO</a></div>
+<h3 style="margin-top:28px">Memoona Sajjad, MD</h3><div class="row"><a class="btn" href="tel:+923099832788">Call 0309-9832788</a><a class="btn wa" href="https://wa.me/923099832788" target="_blank" rel="noopener">WhatsApp MD</a></div></div>
+</div></section>
+<section class="cta"><div class="wrap"><h2>Your next trip starts with a hello</h2><p style="margin-bottom:24px;font-weight:700">Send us your plan and ask your questions.</p><a class="btn" data-wa>Chat on WhatsApp</a></div></section>
+</main>
+<footer><div class="wrap">
+<div><h3>Fast Consultant Travel and Tours</h3><p>Visa and travel assistance. A private consultancy, not a government office or embassy.</p></div>
+<div><h3>Office</h3><p>Fazal Plaza, 1st Floor, Dhulyan Chowk, Dinga</p></div>
+<div><h3>Call us</h3><p>Moon Mirza, CEO: <a href="tel:+923157855951">0315-7855951</a><br>Memoona Sajjad, MD: <a href="tel:+923099832788">0309-9832788</a><br>© <span id="yr"></span> Fast Consultant Travel and Tours</p></div>
+</div></footer>
+<a class="btn wa float" data-wa aria-label="Chat on WhatsApp">💬 WhatsApp</a>
+<div class="sticky"><a class="btn" href="#book">Start enquiry</a><a class="btn wa" data-wa>WhatsApp</a></div>
+<div id="toast" role="status"></div>
+
 <script>
-const P=[
-["svc-visa","Visa","Guidance with care","#0b4ea2","Documents","Guidance","Appointment"],
-["svc-fly","Flights","Fly with confidence","#e11d2e","Routes","Tickets","Support"],
-["svc-hotel","Hotels","Stay comfortably","#7c3aed","Hotels","Stays","Booking"],
-["svc-umrah","Umrah","A blessed journey","#059669","Makkah","Madinah","Guidance"],
-["svc-tours","Tours","Trips to remember","#ea580c","Tours","Groups","Planning"],
-["dubai","Dubai","City of wonders","#e11d2e","Skyline","Shopping","Desert"],
-["makkah","Makkah","Heart of Islam","#059669","Haram","Umrah","Peace"],
-["turkey","Türkiye","Where East meets West","#dc2626","History","Bosphorus","Bazaars"],
-["thailand","Thailand","Smiles and islands","#0284c7","Beaches","Food","Islands"],
-["malaysia","Malaysia","Truly Asia","#7c3aed","Towers","Nature","Cities"],
-["uk","London","Timeless and grand","#0b4ea2","Landmarks","History","Culture"],
-["europe","Europe","A continent of stories","#b45309","Cities","Culture","Rail"],
-["usa","USA","Big dreams await","#1d4ed8","Cities","Parks","Roads"],
-["canada","Canada","Nature at its best","#dc2626","Lakes","Mountains","Cities"],
-["maldives","Maldives","Paradise on water","#0891b2","Islands","Ocean","Resorts"]];
-document.getElementById('grid').innerHTML=P.map(p=>`<article class="poster" style="--c:${p[3]}"><img src="assets/${p[0]}.webp" alt="${p[1]}" loading="lazy"><div class="p-in"><div class="fc">FAST <b>CONSULTANT</b></div><div class="explore">Explore</div><div class="dest">${p[1]}</div><div class="tag">${p[2]}</div><div class="spacer"></div><div class="feats"><div class="feat"><i>✦</i>${p[4]}</div><div class="feat"><i>◆</i>${p[5]}</div><div class="feat"><i>●</i>${p[6]}</div></div><a class="discover" target="_blank" rel="noopener" href="https://wa.me/923157855951?text=${encodeURIComponent('Assalamualaikum, I want details about '+p[1])}">✈ Discover ›</a></div></article>`).join('');
-const S=["Visa Guidance","Flight Booking","Hotel Booking","Umrah Packages","Tour Packages","Travel Insurance","Airport Transfers","Group Travel"];
-document.getElementById('svc').innerHTML=S.map(s=>`<div class="card"><b>${s}</b><p>Ask us for details and availability.</p></div>`).join('');
-function send(){const n=document.getElementById('name').value||'Guest',need=document.getElementById('need').value;window.open('https://wa.me/923157855951?text='+encodeURIComponent(`Assalamualaikum, I am ${n}. I want an appointment for ${need}.`),'_blank')}
-</script></body></html>
+// Main WhatsApp number: country code + number, digits only
+const WHATSAPP_NUMBER = "923157855951";
+// EDIT ME: destinations you actually serve [name, code, region, colour]
+const D=[["United Arab Emirates","AE","Middle East","#d9401f"],["Saudi Arabia","SA","Middle East","#08775a"],["Turkey","TR","Europe","#c2186a"],["Japan","JP","Asia","#2b3cff"],["Thailand","TH","Asia","#ffc91f"],["Malaysia","MY","Asia","#6b2bd9"],["Singapore","SG","Asia","#d9401f"],["United Kingdom","GB","Europe","#15134f"],["France (Schengen)","FR","Europe","#2b3cff"],["Italy (Schengen)","IT","Europe","#08775a"],["United States","US","Americas","#c2186a"],["Canada","CA","Americas","#d9401f"],["Australia","AU","Oceania","#ffc91f"]];
+const $=s=>document.querySelector(s);
+let people=1,region="All";
+const wa=()=>`Hello Fast Consultant, I would like help with a ${$('#type').value.toLowerCase()} visa for ${$('#country').value}. Travellers: ${people}.`;
+
+document.addEventListener('click',e=>{
+ const a=e.target.closest('[data-wa]');if(!a)return;
+ if(!/^\d{8,15}$/.test(WHATSAPP_NUMBER)){e.preventDefault();toast("WhatsApp isn’t set up yet. Site owner: add your number to WHATSAPP_NUMBER.");}
+});
+function links(){document.querySelectorAll('[data-wa]').forEach(a=>{a.href=`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(wa())}`;a.target="_blank";a.rel="noopener"})}
+let tt;function toast(m){$('#toast').textContent=m;clearTimeout(tt);tt=setTimeout(()=>$('#toast').textContent="",4500)}
+
+function summary(){
+ $('#num').textContent=people;$('#minus').disabled=people<2;$('#plus').disabled=people>19;
+ $('#sum').innerHTML=[["Destination",$('#country').value],["Visa type",$('#type').value],["Travellers",people],["Next step","Confirm requirements"]].map(([k,v])=>`<div><dt>${k}</dt><dd class="flip">${v}</dd></div>`).join('');
+ links();
+}
+function checklist(){
+ const extra={Tourist:["Travel itinerary","Accommodation details","Proof of funds"],Business:["Invitation letter","Employer or company letter","Proof of funds"],"Family visit":["Invitation from your host","Host’s ID or residence proof","Proof of relationship"],Student:["Admission letter","Academic records","Proof of funds for study"],Work:["Job offer or contract","Qualifications and CV","Work permit or sponsor papers"]};
+ $('#list').innerHTML=["Valid passport","Recent photographs","Completed application form",...extra[$('#type').value]].map(x=>`<label><input type="checkbox">${x}</label>`).join('');
+ progress();
+}
+function progress(){
+ const all=$('#list').querySelectorAll('input'),n=$('#list').querySelectorAll(':checked').length;
+ $('#bar').value=n/all.length*100;
+ $('#pt').textContent=n==all.length?`All ${n} ticked. Now check them against the official list.`:`${n} of ${all.length} ready`;
+}
+function pick(name){$('#country').value=name;summary();$('#results').hidden=true;$('#q').value=name;$('#plan').scrollIntoView()}
+function cards(){
+ $('#grid').innerHTML=D.filter(d=>region=="All"||d[2]==region).map((d,i)=>`<button class="card ${d[1]=='TH'||d[1]=='AU'?'y':''}" style="--c:${d[3]};animation-delay:${i*40}ms" data-c="${d[0]}"><em aria-hidden="true">${d[1]}</em><strong>${d[0]}</strong><span>${d[2]}. Plan this visa</span></button>`).join('');
+}
+function search(){
+ const v=$('#q').value.trim().toLowerCase(),r=$('#results');
+ r.hidden=!v;
+ const m=D.filter(d=>(d[0]+' '+d[2]).toLowerCase().includes(v));
+ r.innerHTML=m.length?m.map(d=>`<li><button data-c="${d[0]}">${d[0]} (${d[2]})</button></li>`).join(''):`<li style="padding:10px">No match. <a href="#" data-wa>Ask us about it on WhatsApp</a></li>`;
+ links();
+}
+$('#country').innerHTML=D.map(d=>`<option>${d[0]}</option>`).join('');
+$('#chips').innerHTML=["All",...new Set(D.map(d=>d[2]))].map(r=>`<button aria-pressed="${r=="All"}">${r}</button>`).join('');
+$('#chips').onclick=e=>{if(e.target.tagName!="BUTTON")return;region=e.target.textContent;[...$('#chips').children].forEach(b=>b.setAttribute('aria-pressed',b==e.target));cards()};
+["#grid","#results"].forEach(s=>$(s).addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(b)pick(b.dataset.c)}));
+$('#q').oninput=search;
+$('#q').onkeydown=e=>{if(e.key=="Enter")$('#results [data-c]')?.click();if(e.key=="Escape")$('#results').hidden=true};
+document.addEventListener('click',e=>{if(!e.target.closest('.search'))$('#results').hidden=true});
+$('#country').onchange=summary;
+$('#type').onchange=()=>{summary();checklist()};
+$('#minus').onclick=()=>{people=Math.max(1,people-1);summary()};
+$('#plus').onclick=()=>{people=Math.min(20,people+1);summary()};
+$('#list').onchange=progress;
+$('#mq').innerHTML=D.map(d=>d[0]+' ✈ ').join('').repeat(2);
+$('#yr').textContent=new Date().getFullYear();
+let last=0;addEventListener('scroll',()=>{$('#head').classList.toggle('hide',scrollY>last&&scrollY>200);last=scrollY},{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(x=>x.isIntersecting&&x.target.classList.add('on')),{threshold:.6});
+document.querySelectorAll('.step').forEach(s=>io.observe(s));
+cards();summary();checklist();
+
+// Booking tabs. Field: [label, type or options, default, optional]
+const now=new Date(),today=new Date(now-now.getTimezoneOffset()*6e4).toISOString().slice(0,10);
+const months=["Exact dates",...[...Array(12)].map((_,i)=>new Date(now.getFullYear(),now.getMonth()+i,1).toLocaleString('en',{month:'long',year:'numeric'}))];
+const n=(a,b)=>[...Array(b-a+1)].map((_,i)=>String(i+a));
+const S={
+"✈ Flights":[["From","text"],["To","text"],["Trip",["Return","One way"]],["Cabin",["Economy","Premium economy","Business","First"]],["Departure","date"],["Return","date"],["Flexible month",months],["Adults",n(1,9)],["Children",n(0,8)],["Infants",n(0,4)]],
+"🏨 Hotels":[["City or hotel","text"],["Check-in","date"],["Check-out","date"],["Guests",n(1,20),"2"],["Rooms",n(1,10)]],
+"🕋 Umrah":[["Departure city","text"],["Preferred month",months.slice(1)],["Travellers",n(1,20)],["Room sharing",["Double","Triple","Quad","Sharing"]],["Nights in Makkah",n(1,20),"7"],["Nights in Madinah",n(1,20),"7"]],
+"🛡 Insurance":[["Destination","text"],["Travellers",n(1,20)],["Cover from","date"],["Cover until","date"]],
+"🗓 Embassy / VFS":[["Country","text"],["Appointment at",["Embassy or consulate","VFS or visa centre","Not sure"]],["Preferred date","date","",1],["Applicants",n(1,20)]],
+"📁 Visa file":[["Country","text"],["Visa type",["Tourist","Business","Family visit","Student","Work"]],["Applicants",n(1,20)],["Notes","text","",1]]};
+const names=Object.keys(S);let tab=0;
+$('#tabs').innerHTML=names.map((t,i)=>`<button role="tab" id="t${i}" aria-controls="f${i}">${t}</button>`).join('');
+$('#forms').innerHTML=names.map((t,i)=>`<div class="form" role="tabpanel" id="f${i}" aria-labelledby="t${i}">`+S[t].map(([l,k,d='',o])=>`<label data-l="${l}">${l}${o?' (optional)':''}${Array.isArray(k)?`<select data-k="${l}">${k.map(x=>`<option${x==d?' selected':''}>${x}</option>`).join('')}</select>`:`<input data-k="${l}" type="${k}" ${k=='date'?`min="${today}"`:''} ${o?'data-o':''}>`}</label>`).join('')+(i?'':'<button type="button" class="btn wide" id="swap" style="margin-top:18px">⇄ Swap cities</button>')+`</div>`).join('');
+const f=(k,i=tab)=>$(`#f${i} [data-k="${k}"]`);
+const esc=s=>s.replace(/[&<>"]/g,c=>`&#${c.charCodeAt(0)};`);
+function trip(){
+ const flex=f('Flexible month',0).value!="Exact dates",one=f('Trip',0).value=="One way";
+ for(const [k,off] of [["Departure",flex],["Return",flex||one]]){const el=f(k,0);el.disabled=off;el.parentElement.hidden=off}
+ const els=[...document.querySelectorAll(`#f${tab} [data-k]`)].filter(e=>!e.disabled);
+ const rows=els.map(e=>[e.dataset.k,e.value.trim()]);
+ $('#bt').textContent=names[tab];
+ $('#bs').innerHTML=rows.map(([k,v])=>`<div><dt>${k}</dt><dd>${esc(v)||'Add above'}</dd></div>`).join('');
+ $('#send').href=`https://wa.me/${$('#to').value}?text=`+encodeURIComponent(`Hello Fast Consultant, my ${names[tab].slice(names[tab].indexOf(' ')+1)} enquiry:\n`+rows.filter(r=>r[1]).map(r=>r.join(': ')).join('\n'));
+}
+function show(i){tab=i;names.forEach((_,j)=>{$('#f'+j).hidden=j!=i;$('#t'+j).setAttribute('aria-selected',j==i)});trip()}
+$('#tabs').onclick=e=>{const b=e.target.closest('button');if(b)show(+b.id.slice(1))};
+$('#forms').oninput=trip;$('#forms').onchange=trip;$('#to').onchange=trip;
+$('#swap').onclick=()=>{const a=f('From',0),b=f('To',0);[a.value,b.value]=[b.value,a.value];trip()};
+$('#send').onclick=e=>{
+ const els=[...document.querySelectorAll(`#f${tab} input`)].filter(x=>!x.disabled);
+ const bad=els.find(x=>!x.hasAttribute('data-o')&&!x.value.trim()),d=els.filter(x=>x.type=='date'&&x.value);
+ let m="";
+ if(bad)m=`Please add: ${bad.dataset.k}.`;
+ else if(d.some(x=>x.value<today))m="Choose today or a later date.";
+ else if(d.length>1&&d[1].value<d[0].value)m="The end date is before the start date.";
+ else if(tab==0&&+f('Infants').value>+f('Adults').value)m="Each infant needs an accompanying adult.";
+ if(m){e.preventDefault();toast(m);bad?.focus()}
+};
+show(0);
+</script>
+</body>
+</html>
