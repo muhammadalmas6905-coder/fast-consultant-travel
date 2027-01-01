@@ -1,0 +1,34 @@
+name: Extract Claude v2
+on:
+  push:
+    paths:
+      - '.github/workflows/extract-claude-v2.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract v2 zip over site root
+        run: |
+          set -e
+          rm -rf /tmp/site
+          mkdir -p /tmp/site
+          unzip -o fast-consultant-claude-v2.zip -d /tmp/site
+          src=/tmp/site
+          if [ ! -f "$src/index.html" ]; then
+            found=$(find /tmp/site -name index.html | head -n 1)
+            test -n "$found"
+            src=$(dirname "$found")
+          fi
+          cp -a "$src"/. .
+          rm -rf __MACOSX
+          rm -f .DS_Store fast-consultant-claude-v2.zip .github/workflows/extract-claude-v2.yml
+          grep -qi "Pack the dream" index.html
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Deploy Claude Fast Consultant v2"
+          git push
