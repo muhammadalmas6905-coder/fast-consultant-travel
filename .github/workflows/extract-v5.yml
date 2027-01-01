@@ -1,0 +1,42 @@
+name: Extract v5 zip
+on:
+  push:
+    paths:
+      - 'fast-consultant-claude-v5.zip'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract zip to root
+        run: |
+          set -e
+          test -f fast-consultant-claude-v5.zip
+          mkdir -p /tmp/site
+          unzip -o fast-consultant-claude-v5.zip -d /tmp/site
+          rm -rf __MACOSX /tmp/site/__MACOSX
+          SRC=/tmp/site
+          if [ ! -f "$SRC/index.html" ]; then
+            COUNT=$(find "$SRC" -mindepth 1 -maxdepth 1 -type d | wc -l)
+            FILES=$(find "$SRC" -mindepth 1 -maxdepth 1 -type f | wc -l)
+            if [ "$COUNT" = "1" ] && [ "$FILES" = "0" ]; then
+              SRC=$(find "$SRC" -mindepth 1 -maxdepth 1 -type d)
+            fi
+          fi
+          test -f "$SRC/index.html"
+          find . -mindepth 1 -maxdepth 1 ! -name .git ! -name .github -exec rm -rf {} +
+          cp -a "$SRC"/. .
+          rm -f fast-consultant-claude-v5.zip
+          rm -f .github/workflows/extract-v5.yml
+          rmdir .github/workflows .github 2>/dev/null || true
+          ls -la
+      - name: Commit deployed site
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Deploy Fast Consultant Claude v5 office navy-gold" || echo "No changes"
+          git push
