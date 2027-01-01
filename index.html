@@ -1,0 +1,74 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fast Consultant Travel and Tours — Preview</title>
+<style>
+*{box-sizing:border-box;margin:0}body{font-family:Arial,Helvetica,sans-serif;background:linear-gradient(180deg,#fff7e6,#ffe9c9 40%,#fff);color:#123;overflow-x:hidden}
+.wrap{max-width:1180px;margin:auto;padding:18px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px}.brand{font-weight:900;font-size:clamp(20px,5vw,34px);color:#0b4ea2}.brand span{color:#e11d2e}
+.chip{background:#e11d2e;color:#fff;font-weight:900;padding:7px 12px;border-radius:999px;font-size:12px;letter-spacing:.12em}
+.hero{position:relative;margin-top:16px;border-radius:28px;overflow:hidden;min-height:520px;background:url(assets/hero.webp) center/cover;box-shadow:0 18px 40px #0003}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#7dd3fc55,transparent 35%,#0b2a5bcc)}
+.hero-in{position:relative;z-index:2;padding:34px 22px;color:#fff;text-align:center}
+.hero small{font-weight:900;letter-spacing:.25em}.hero h1{font-size:clamp(44px,11vw,104px);line-height:.92;font-weight:900;text-shadow:0 4px 0 #0b4ea2,0 10px 24px #0008}
+.hero h1 em{color:#ffd23f;font-style:normal}.hero p{font-weight:700;margin:14px auto;max-width:620px}
+.ribbon{height:14px;background:repeating-linear-gradient(90deg,#e11d2e 0 60px,#ffd23f 60px 120px,#0b4ea2 120px 180px);border-radius:999px;margin:22px 0}
+h2{font-size:clamp(30px,7vw,54px);font-weight:900;color:#0b4ea2}h2 span{color:#e11d2e}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:18px}
+.poster{position:relative;border-radius:24px;overflow:hidden;background:#fff;box-shadow:0 14px 30px #0003;border:3px solid #fff;min-height:430px;display:flex;flex-direction:column}
+.poster img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.poster::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#38bdf866,transparent 30%,transparent 55%,#fffffff2 82%)}
+.p-in{position:relative;z-index:2;padding:16px;display:flex;flex-direction:column;flex:1}
+.fc{align-self:center;background:#ffffffdd;color:#0b4ea2;font-weight:900;border-radius:999px;padding:6px 12px;font-size:12px;box-shadow:0 4px 12px #0003}
+.fc b{color:#e11d2e}.explore{margin-top:12px;text-align:center;color:#fff;font-weight:900;font-size:22px;text-shadow:0 2px 8px #0009}
+.dest{text-align:center;font-size:clamp(42px,11vw,56px);line-height:.95;font-weight:900;color:var(--c);-webkit-text-stroke:1.5px #fff;text-shadow:0 3px 0 #fff,0 8px 18px #0007}
+.tag{text-align:center;color:#fff;font-weight:800;text-shadow:0 2px 8px #000a;margin-top:6px}
+.spacer{flex:1}.feats{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+.feat{background:#ffffffe8;border-radius:14px;padding:8px 4px;text-align:center;font-size:11px;font-weight:900;color:#0b4ea2;box-shadow:0 4px 10px #0002}
+.feat i{display:block;font-style:normal;font-size:18px}
+.discover{margin-top:10px;display:block;text-align:center;background:linear-gradient(90deg,#0b4ea2,#2196f3);color:#fff;text-decoration:none;font-weight:900;padding:13px;border-radius:999px;box-shadow:0 8px 18px #0b4ea266}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:16px}
+.card{background:#fff;border-radius:20px;padding:18px;box-shadow:0 10px 24px #0002;border-top:6px solid #ffd23f}.card b{color:#0b4ea2;font-size:19px}
+.form{background:linear-gradient(135deg,#0b4ea2,#e11d2e);color:#fff;border-radius:28px;padding:24px;margin:26px 0}
+input,select{width:100%;padding:13px;border:0;border-radius:14px;margin-top:10px;font-size:16px}
+button{width:100%;margin-top:12px;padding:15px;border:0;border-radius:999px;background:#ffd23f;font-weight:900;font-size:17px;cursor:pointer}
+.note{background:#fff;border:2px dashed #e11d2e;border-radius:18px;padding:16px;font-weight:700}
+.bar{position:fixed;left:12px;right:12px;bottom:12px;display:grid;grid-template-columns:1fr 1fr;gap:10px;z-index:9}
+.bar a{text-align:center;padding:15px;border-radius:999px;color:#fff;text-decoration:none;font-weight:900;background:#0b4ea2;box-shadow:0 10px 24px #0005}.bar a:last-child{background:#25d366}
+footer{padding:24px 18px 96px;text-align:center;font-weight:700;color:#555}
+@media(max-width:380px){.grid{grid-template-columns:1fr}.hero{min-height:470px}}
+</style></head><body><div class="wrap">
+<div class="top"><div class="brand">FAST <span>CONSULTANT</span></div><div class="chip">PREVIEW</div></div>
+<section class="hero"><div class="hero-in"><small>TRAVEL AND TOURS</small><h1>EXPLORE<br><em>THE WORLD</em><br>BEAUTIFULLY</h1><p>Visa, flights, hotels, Umrah and tours — planned with care, one tap away.</p></div></section>
+<div class="ribbon"></div>
+<h2>Explore <span>Destinations</span></h2>
+<div class="grid" id="grid"></div>
+<div class="ribbon"></div>
+<h2>Our <span>Services</span></h2>
+<div class="svc" id="svc"></div>
+<section class="form"><h2 style="color:#fff">Book Appointment</h2>
+<input id="name" placeholder="Your name"><select id="need"><option>Visa guidance</option><option>Flight booking</option><option>Hotel booking</option><option>Umrah package</option><option>Tour package</option></select>
+<button onclick="send()">Send on WhatsApp</button></section>
+<div class="note">Honest promise: no visa outcome is promised. Appointment slots depend on embassy / visa-centre availability, insurance cover is confirmed before purchase, and hotels are subject to availability.</div>
+</div><footer>Fast Consultant Travel and Tours — Preview</footer>
+<div class="bar"><a href="tel:+923157855951">Call</a><a href="https://wa.me/923157855951" target="_blank" rel="noopener">WhatsApp</a></div>
+<script>
+const P=[
+["svc-visa","Visa","Guidance with care","#0b4ea2","Documents","Guidance","Appointment"],
+["svc-fly","Flights","Fly with confidence","#e11d2e","Routes","Tickets","Support"],
+["svc-hotel","Hotels","Stay comfortably","#7c3aed","Hotels","Stays","Booking"],
+["svc-umrah","Umrah","A blessed journey","#059669","Makkah","Madinah","Guidance"],
+["svc-tours","Tours","Trips to remember","#ea580c","Tours","Groups","Planning"],
+["dubai","Dubai","City of wonders","#e11d2e","Skyline","Shopping","Desert"],
+["makkah","Makkah","Heart of Islam","#059669","Haram","Umrah","Peace"],
+["turkey","Türkiye","Where East meets West","#dc2626","History","Bosphorus","Bazaars"],
+["thailand","Thailand","Smiles and islands","#0284c7","Beaches","Food","Islands"],
+["malaysia","Malaysia","Truly Asia","#7c3aed","Towers","Nature","Cities"],
+["uk","London","Timeless and grand","#0b4ea2","Landmarks","History","Culture"],
+["europe","Europe","A continent of stories","#b45309","Cities","Culture","Rail"],
+["usa","USA","Big dreams await","#1d4ed8","Cities","Parks","Roads"],
+["canada","Canada","Nature at its best","#dc2626","Lakes","Mountains","Cities"],
+["maldives","Maldives","Paradise on water","#0891b2","Islands","Ocean","Resorts"]];
+document.getElementById('grid').innerHTML=P.map(p=>`<article class="poster" style="--c:${p[3]}"><img src="assets/${p[0]}.webp" alt="${p[1]}" loading="lazy"><div class="p-in"><div class="fc">FAST <b>CONSULTANT</b></div><div class="explore">Explore</div><div class="dest">${p[1]}</div><div class="tag">${p[2]}</div><div class="spacer"></div><div class="feats"><div class="feat"><i>✦</i>${p[4]}</div><div class="feat"><i>◆</i>${p[5]}</div><div class="feat"><i>●</i>${p[6]}</div></div><a class="discover" target="_blank" rel="noopener" href="https://wa.me/923157855951?text=${encodeURIComponent('Assalamualaikum, I want details about '+p[1])}">✈ Discover ›</a></div></article>`).join('');
+const S=["Visa Guidance","Flight Booking","Hotel Booking","Umrah Packages","Tour Packages","Travel Insurance","Airport Transfers","Group Travel"];
+document.getElementById('svc').innerHTML=S.map(s=>`<div class="card"><b>${s}</b><p>Ask us for details and availability.</p></div>`).join('');
+function send(){const n=document.getElementById('name').value||'Guest',need=document.getElementById('need').value;window.open('https://wa.me/923157855951?text='+encodeURIComponent(`Assalamualaikum, I am ${n}. I want an appointment for ${need}.`),'_blank')}
+</script></body></html>
