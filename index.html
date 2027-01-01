@@ -105,7 +105,7 @@ footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr
 .book .pass dd{font-size:1.05rem;overflow-wrap:anywhere}
 .people{border:2px solid var(--ink);border-radius:24px;padding:24px;background:#fff;box-shadow:8px 8px 0 var(--c);transition:transform .25s}
 .people:hover{transform:translateY(-6px) rotate(-.6deg)}
-.photo{aspect-ratio:4/5;max-width:300px;margin:0 auto 18px;border-radius:150px 150px 24px 24px;border:6px solid #fff;outline:3px dashed var(--c);display:grid;place-items:center;text-align:center;overflow:hidden;background:linear-gradient(135deg,#e5e8ff,#ffe9e3,#fff3c4,#e5e8ff);background-size:300%;animation:g 8s linear infinite;font-weight:700;padding:0}
+.photo{aspect-ratio:3/4.55;max-width:300px;margin:0 auto 18px;border-radius:150px 150px 24px 24px;border:6px solid #fff;outline:3px dashed var(--c);display:grid;place-items:center;text-align:center;overflow:hidden;background:linear-gradient(135deg,#e5e8ff,#ffe9e3,#fff3c4,#e5e8ff);background-size:300%;animation:g 8s linear infinite;font-weight:700;padding:0}
 .photo img{width:100%;height:100%;object-fit:cover}
 .photo img:not([hidden])+figcaption{display:none}
 .row{display:flex;flex-wrap:wrap;gap:14px;margin-top:16px}
@@ -119,6 +119,44 @@ nav .l,.float{display:none}
 .sticky{display:grid;grid-template-columns:1fr 1fr;gap:12px;position:fixed;bottom:0;left:0;right:0;background:#fff;padding:10px 14px calc(12px + env(safe-area-inset-bottom,0px));border-top:2px solid var(--ink);z-index:30}
 section{padding:52px 0}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* Poster wall v3 */
+html,body{overflow-x:hidden}
+.posterwall{background:linear-gradient(180deg,#fff7ed,#eff6ff);overflow:hidden}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
+.poster{position:relative;display:block;aspect-ratio:3/4.55;border-radius:24px;overflow:hidden;color:#fff;text-decoration:none;box-shadow:0 16px 34px #0f172a33;isolation:isolate;transform:translateZ(0)}
+.poster img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.8,.2,1),filter .8s}
+.poster:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,#0ea5e955,transparent 38%,#020617cc 88%)}
+.poster:after{content:"";position:absolute;z-index:2;left:-40%;top:0;width:35%;height:100%;background:linear-gradient(100deg,transparent,#ffffff88,transparent);transform:skewX(-18deg);animation:shine 4.5s ease-in-out infinite}
+@keyframes shine{0%,55%{left:-45%}85%,100%{left:115%}}
+.poster:hover img,.poster:focus img{transform:scale(1.12) rotate(.6deg);filter:saturate(1.25)}
+.p-in{position:absolute;z-index:3;inset:0;padding:14px;display:flex;flex-direction:column}
+.p-brand{white-space:nowrap;font-size:9px;font-weight:900;letter-spacing:.14em;background:#ffffffdd;color:#0f172a;border-radius:999px;padding:5px 8px;align-self:flex-start}
+.p-explore{font-family:Georgia,serif;font-style:italic;font-size:24px;text-shadow:0 2px 12px #000;margin-top:10px}
+.p-name{font-size:clamp(21px,2.6vw,32px);overflow-wrap:anywhere;line-height:.92;font-weight:1000;letter-spacing:-.04em;text-shadow:0 3px 0 #00000055,0 8px 22px #000}
+.p-tag{font-weight:800;font-size:12px;margin-top:6px;text-shadow:0 2px 8px #000}
+.p-spacer{flex:1}
+.p-chips{display:flex;gap:5px;flex-wrap:wrap}.p-chips span{background:#ffffffe8;color:#111827;border-radius:999px;padding:4px 7px;font-size:10px;font-weight:900}
+.p-cta{flex:none;margin-top:8px;background:#2563eb;color:#fff;border-radius:999px;padding:9px 12px;font-weight:1000;text-align:center;box-shadow:0 8px 20px #2563eb88;animation:pulse 2.4s infinite}
+@keyframes pulse{50%{transform:translateY(-2px) scale(1.02)}}
+.p-ribbon{height:6px;margin:8px -14px -14px;flex:none;background:linear-gradient(90deg,#dc2626 0 33%,#f59e0b 33% 66%,#2563eb 66%)}
+
+.reveal-p{opacity:0;transform:translateY(26px) scale(.97);transition:.7s cubic-bezier(.2,.8,.2,1)}.reveal-p.in{opacity:1;transform:none}
+@media(max-width:480px){.pgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.poster{aspect-ratio:3/4.7}.p-in{padding:10px}.p-name{font-size:20px}.p-brand{font-size:8px;padding:4px 6px}.p-explore{font-size:18px}.p-chips span{font-size:9px;padding:3px 5px}.p-cta{font-size:12px;padding:8px 6px}}
+@media(prefers-reduced-motion:reduce){.poster:after,.p-cta{animation:none}.poster img,.reveal-p{transition:none}.reveal-p{opacity:1;transform:none}}
+
+/* Office navy-gold v5 */
+body{background:#f8fbff}header{background:#071633f2;border-bottom:3px solid #d9a441;color:#fff}.brand{color:#fff}.brand b{background:linear-gradient(135deg,#f6c453,#b97a12);color:#071633}
+.hero-wrap{background:radial-gradient(circle at 85% 15%,#2b5ea766,transparent 34%),linear-gradient(145deg,#04102b,#0a2452 58%,#123a7a);color:#fff;overflow:hidden;position:relative}
+.hero-wrap:before{content:"✈";position:absolute;right:4%;top:8%;font-size:clamp(90px,18vw,220px);color:#f6c45322;transform:rotate(18deg)}
+.hero{position:relative;z-index:1}.fast-gold{font-size:clamp(4.5rem,14vw,9rem);line-height:.82;font-weight:1000;letter-spacing:-.05em;background:linear-gradient(180deg,#fff0a6,#f6c453 45%,#a96d08);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none}
+.consultant{font-size:clamp(2rem,6vw,4rem);font-weight:1000;letter-spacing:.02em}.tours{display:inline-block;background:linear-gradient(90deg,#8a5a08,#f6c453,#8a5a08);color:#071633;font-weight:1000;padding:8px 22px;border-radius:4px 24px 4px 24px;margin:10px 0}
+.dream{font-family:Georgia,serif;font-style:italic;font-size:clamp(1.5rem,4vw,2.4rem);color:#ffe9a8}
+.dest-strip{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}.dest-strip a{background:#ffffff14;border:1px solid #f6c45388;color:#fff;border-radius:999px;padding:7px 12px;text-decoration:none;font-weight:800}
+.orbit{background:radial-gradient(circle at 35% 30%,#7dd3fc,#1d4ed8 55%,#071633);border:4px solid #d9a441;box-shadow:0 24px 60px #0008}
+.people{border-color:#071633}.people:first-child{box-shadow:8px 8px 0 #d9a441}.photo{outline-color:#d9a441;background:#071633;color:#ffe9a8}
+.office-photo{width:100%;border-radius:24px;border:4px solid #d9a441;box-shadow:0 20px 45px #07163344;object-fit:cover;aspect-ratio:4/5}
+.goldline{height:6px;background:linear-gradient(90deg,#8a5a08,#f6c453,#fff0a6,#f6c453,#8a5a08)}
 </style>
 </head>
 <body>
@@ -128,20 +166,16 @@ section{padding:52px 0}}
 <a class="btn wa" data-wa>Apply</a>
 </nav></header>
 <main id="top">
-<div class="wrap hero">
-<div>
-<h1>Pack the dream. <span class="grad">We’ll sort the papers.</span></h1>
-<p style="font-size:1.2rem;margin-top:16px">Fast Consultant Travel and Tours helps you plan your visa application and your trip, one clear step at a time.</p>
-<div class="search">
-<label for="q">Where to next?</label>
-<input id="q" placeholder="Try Japan, Turkey or Europe" autocomplete="off" aria-controls="results">
-<ul id="results" aria-label="Matching destinations" hidden></ul>
+<div class="hero-wrap"><div class="wrap hero">
+<div><div class="fast-gold">FAST</div><div class="consultant">CONSULTANT</div><div class="tours">TRAVEL &amp; TOURS</div>
+<p class="dream">Make Your Dreams Come True ✈</p>
+<p style="font-size:1.15rem;margin-top:14px">Visa, Umrah, flights, hotels and tours — planned with care from Dinga.</p>
+<div class="search"><label for="q">Where to next?</label><input id="q" placeholder="Try USA, UK or Schengen" autocomplete="off" aria-controls="results"><ul id="results" aria-label="Matching destinations" hidden></ul></div>
+<p style="margin-top:22px;font-weight:1000;color:#f6c453">✈ TOP DESTINATIONS</p><div class="dest-strip"><a href="#posters">🇺🇸 USA</a><a href="#posters">🇨🇦 Canada</a><a href="#posters">🇬🇧 UK</a><a href="#posters">🇦🇺 Australia</a><a href="#posters">🇳🇿 New Zealand</a></div>
+<p style="margin-top:18px;font-weight:1000;color:#f6c453">🇪🇺 SCHENGEN COUNTRIES</p><div class="dest-strip"><a href="#posters">🇮🇹 Italy</a><a href="#posters">🇪🇸 Spain</a><a href="#posters">🇩🇪 Germany</a><a href="#posters">🇧🇪 Belgium</a><a href="#posters">🇳🇱 Netherlands</a></div>
 </div>
-</div>
-<div class="orbit" aria-hidden="true"><div class="plane"><span>✈</span></div>
-<span class="stamp" style="top:12%;left:-4%;color:#c92f12">Passport ready</span>
-<span class="stamp" style="bottom:14%;right:-4%;color:#08775a;animation-delay:1s">Bags packed</span></div>
-</div>
+<div class="orbit" aria-hidden="true"><div class="plane"><span>✈</span></div><span class="stamp" style="top:12%;left:-4%;color:#071633">Your Visa</span><span class="stamp" style="bottom:14%;right:-4%;color:#8a5a08;animation-delay:1s">Our Service</span></div>
+</div><div class="goldline"></div></div>
 <section id="book" class="band"><div class="wrap">
 <h2>Where can we help you go?</h2><p>Choose a service, fill in your plan and send it on WhatsApp.</p>
 <div class="tabs" id="tabs" role="tablist" aria-label="Services"></div>
@@ -197,6 +231,10 @@ section{padding:52px 0}}
 <details name="f"><summary>What if I was refused before?</summary><p>Tell us, and declare it wherever the form asks. Keep the refusal letter so the stated reasons can be reviewed.</p></details>
 </div></section>
 
+<section id="posters" class="posterwall"><div class="wrap">
+<p class="kick">Tap a poster, ask on WhatsApp</p><h2>Explore, tap, travel.</h2>
+<p style="font-weight:700;margin-bottom:20px">21 animated posters. Kisi poster par click karein, usi destination ya service ki query seedha WhatsApp par ready ho jayegi.</p>
+<div class="pgrid" id="pgrid"></div></div></section>
 <section id="ceo"><div class="wrap">
 <h2>Meet our leadership</h2>
 <div class="two" style="margin-top:24px">
@@ -205,7 +243,7 @@ section{padding:52px 0}}
 <figure class="photo"><img alt="Moon Mirza, CEO" hidden><figcaption>📷<br>CEO photo coming soon</figcaption></figure>
 <h3 style="font-size:2rem">Moon Mirza</h3><p><strong>Chief Executive Officer</strong></p>
 <p style="margin-top:12px">Welcome to Fast Consultant Travel and Tours. Whether you are planning Umrah, a family visit, study, work or a holiday, bring us your questions. We want you to understand each step before you decide.</p>
-<div class="row"><a class="btn" href="tel:+923157855951">Call 0315-7855951</a><a class="btn wa" href="https://wa.me/923157855951" target="_blank" rel="noopener">WhatsApp</a></div></article>
+<div class="row"><a class="btn" href="tel:+923157855951">Call +92 315 7855951</a><a class="btn wa" href="https://wa.me/923157855951" target="_blank" rel="noopener">WhatsApp</a></div></article>
 <article class="people" style="--c:var(--blue)">
 <!-- MD PHOTO: add src and delete hidden -->
 <figure class="photo"><img alt="Memoona Sajjad, MD" hidden><figcaption>📷<br>MD photo coming soon</figcaption></figure>
@@ -213,15 +251,15 @@ section{padding:52px 0}}
 <div class="row"><a class="btn" href="tel:+923099832788">Call 0309-9832788</a><a class="btn wa" href="https://wa.me/923099832788" target="_blank" rel="noopener">WhatsApp</a></div></article>
 </div></div></section>
 <section id="contact" class="band"><div class="wrap two">
-<div><h2>Visit our office</h2><p style="font-size:1.25rem">Fazal Plaza, 1st Floor,<br>Dhulyan Chowk, Dinga</p><div class="row"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Fazal+Plaza+Dhulyan+Chowk+Dinga">Find on map</a></div></div>
-<div><h3>Moon Mirza, CEO</h3><div class="row"><a class="btn" href="tel:+923157855951">Call 0315-7855951</a><a class="btn wa" href="https://wa.me/923157855951" target="_blank" rel="noopener">WhatsApp CEO</a></div>
+<div><img class="office-photo" src="assets/office.webp" alt="Fast Consultant office front in Dinga" loading="lazy"><h2 style="margin-top:20px">Visit our office</h2><p style="font-size:1.25rem">Fazal Plaza, 1st Floor, Office No 13,<br>Dulyan Chowk, Dinga</p><div class="row"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Fazal+Plaza+Office+13+Dulyan+Chowk+Dinga">Find on map</a></div></div>
+<div><h3>Moon Mirza, CEO</h3><div class="row"><a class="btn" href="tel:+923157855951">Call +92 315 7855951</a><a class="btn wa" href="https://wa.me/923157855951" target="_blank" rel="noopener">WhatsApp CEO</a></div>
 <h3 style="margin-top:28px">Memoona Sajjad, MD</h3><div class="row"><a class="btn" href="tel:+923099832788">Call 0309-9832788</a><a class="btn wa" href="https://wa.me/923099832788" target="_blank" rel="noopener">WhatsApp MD</a></div></div>
 </div></section>
 <section class="cta"><div class="wrap"><h2>Your next trip starts with a hello</h2><p style="margin-bottom:24px;font-weight:700">Send us your plan and ask your questions.</p><a class="btn" data-wa>Chat on WhatsApp</a></div></section>
 </main>
 <footer><div class="wrap">
 <div><h3>Fast Consultant Travel and Tours</h3><p>Visa and travel assistance. A private consultancy, not a government office or embassy.</p></div>
-<div><h3>Office</h3><p>Fazal Plaza, 1st Floor, Dhulyan Chowk, Dinga</p></div>
+<div><h3>Office</h3><p>Fazal Plaza, 1st Floor, Office No 13, Dulyan Chowk, Dinga</p></div>
 <div><h3>Call us</h3><p>Moon Mirza, CEO: <a href="tel:+923157855951">0315-7855951</a><br>Memoona Sajjad, MD: <a href="tel:+923099832788">0309-9832788</a><br>© <span id="yr"></span> Fast Consultant Travel and Tours</p></div>
 </div></footer>
 <a class="btn wa float" data-wa aria-label="Chat on WhatsApp">💬 WhatsApp</a>
@@ -285,8 +323,8 @@ $('#list').onchange=progress;
 $('#mq').innerHTML=D.map(d=>d[0]+' ✈ ').join('').repeat(2);
 $('#yr').textContent=new Date().getFullYear();
 let last=0;addEventListener('scroll',()=>{$('#head').classList.toggle('hide',scrollY>last&&scrollY>200);last=scrollY},{passive:true});
-const io=new IntersectionObserver(es=>es.forEach(x=>x.isIntersecting&&x.target.classList.add('on')),{threshold:.6});
-document.querySelectorAll('.step').forEach(s=>io.observe(s));
+const pio=new IntersectionObserver(es=>es.forEach(x=>x.isIntersecting&&x.target.classList.add('on')),{threshold:.6});
+document.querySelectorAll('.step').forEach(s=>pio.observe(s));
 cards();summary();checklist();
 
 // Booking tabs. Field: [label, type or options, default, optional]
@@ -329,6 +367,32 @@ $('#send').onclick=e=>{
  if(m){e.preventDefault();toast(m);bad?.focus()}
 };
 show(0);
+
+const POSTERS=[
+["svc-visa","Visa Guidance","Documents se appointment tak","Visa","File","Guidance"],
+["svc-fly","Flights","Fly with confidence","Routes","Tickets","Support"],
+["svc-hotel","Hotels","Stay sorted, tension khatam","Hotels","Booking","Confirm"],
+["svc-umrah","Umrah","Safar ibadat, planning hamari","Visa","Hotel","Transport"],
+["svc-tours","Tours","Ghoomo, hum plan karte hain","Tours","Guide","Plan"],
+["dubai","Dubai","City of gold and sky","Visa","Flight","Hotel"],
+["makkah","Makkah","Dil ka safar","Umrah","Hotel","Ziyarah"],
+["turkey","Türkiye","Istanbul calling","Visa","Tour","Flight"],
+["thailand","Thailand","Beaches, food, fun","Visa","Hotel","Tour"],
+["malaysia","Malaysia","Kuala Lumpur vibes","Visa","Flight","Stay"],
+["uk","London","UK dream start yahan se","Visa","File","Guidance"],
+["europe","Europe","Schengen route plan","Visa","Docs","Appointment"],
+["usa","USA","America file guidance","Visa","Interview","File"],
+["canada","Canada","Maple country calling","Visa","File","Plan"],
+["maldives","Maldives","Blue water, clear mind","Honeymoon","Hotel","Flight"],
+["singapore","Singapore","Future city tour","Visa","Hotel","Tour"],
+["australia","Australia","Sydney se shuruaat","Visa","File","Guidance"],
+["italy","Italy","Rome ki galiyan","Schengen","Tour","Hotel"],
+["france","France","Paris je t'aime","Schengen","Tour","Flight"],
+["qatar","Qatar","Doha stopover style","Visa","Flight","Hotel"],
+["azerbaijan","Azerbaijan","Baku ki hawa","Visa","Tour","Hotel"]];
+document.getElementById('pgrid').innerHTML=POSTERS.map(p=>`<a class="poster reveal-p" target="_blank" rel="noopener" aria-label="WhatsApp query ${p[1]}" href="https://wa.me/923157855951?text=${encodeURIComponent('Assalamualaikum Fast Consultant, mujhe '+p[1]+' ke baare mein details chahiye. Please guide karein.')}"><img src="assets/${p[0]}.webp" alt="${p[1]} travel poster" loading="lazy" decoding="async" width="480" height="600"><div class="p-in"><span class="p-brand">FAST CONSULTANT</span><div class="p-explore">Explore</div><div class="p-name">${p[1]}</div><div class="p-tag">Travel planned with care</div><div class="p-spacer"></div><div class="p-chips"><span>✦ Guidance</span><span>◆ Booking</span><span>● Support</span></div><div class="p-cta">✈ Discover ›</div><div class="p-ribbon"></div></div></a>`).join('');
+const posterIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');posterIO.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal-p').forEach((el,i)=>{el.style.transitionDelay=(i%6*60)+'ms';posterIO.observe(el)});
 </script>
 </body>
 </html>
