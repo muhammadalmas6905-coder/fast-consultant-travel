@@ -157,6 +157,129 @@ body{background:#f8fbff}header{background:#071633f2;border-bottom:3px solid #d9a
 .people{border-color:#071633}.people:first-child{box-shadow:8px 8px 0 #d9a441}.photo{outline-color:#d9a441;background:#071633;color:#ffe9a8}
 .office-photo{width:100%;border-radius:24px;border:4px solid #d9a441;box-shadow:0 20px 45px #07163344;object-fit:cover;aspect-ratio:4/5}
 .goldline{height:6px;background:linear-gradient(90deg,#8a5a08,#f6c453,#fff0a6,#f6c453,#8a5a08)}
+
+/* Service promotional posters v6 - navy gold lock */
+.svcwall{background:radial-gradient(circle at 12% 0,#f6c4532b,transparent 30%),radial-gradient(circle at 92% 18%,#2b5ea755,transparent 34%),linear-gradient(160deg,#030d24,#071633 55%,#0a2452);color:#fff;overflow:hidden;position:relative}
+.svcwall:before{content:"FAST ✈ CONSULTANT ✈ TRAVEL & TOURS ✈ ";position:absolute;top:18px;left:-20px;white-space:nowrap;font:1000 54px/1 'Bricolage Grotesque',sans-serif;color:#ffffff09;letter-spacing:.02em}
+.svc-head{position:relative;display:flex;align-items:end;justify-content:space-between;gap:18px;margin-bottom:24px}
+.svc-kick{color:#f6c453;font-weight:1000;letter-spacing:.18em;font-size:.78rem;text-transform:uppercase}
+.svc-head h2{font-size:clamp(2.4rem,7vw,4.6rem);line-height:.9;margin:6px 0 0}.svc-head h2 em{font-family:Georgia,serif;font-weight:400;color:#ffe9a8}
+.svc-note{max-width:300px;font-weight:700;color:#dbeafe}
+.svc-grid{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.svc-poster{position:relative;display:block;aspect-ratio:4/5.15;border-radius:28px;overflow:hidden;color:#fff;text-decoration:none;isolation:isolate;border:2px solid #f6c45399;box-shadow:0 26px 55px #0009;transform:translateZ(0)}
+.svc-poster img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.8,.2,1),filter .9s}
+.svc-poster:hover img,.svc-poster:focus-visible img{transform:scale(1.1) rotate(.5deg);filter:saturate(1.2)}
+.svc-poster:after{content:"";position:absolute;z-index:5;left:-45%;top:0;width:34%;height:100%;background:linear-gradient(100deg,transparent,#ffffff70,transparent);transform:skewX(-18deg);animation:shine 4.8s ease-in-out infinite}
+.svc-num{position:absolute;z-index:6;top:14px;right:14px;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#fff0a6,#d9a441);color:#071633;font:1000 1.15rem 'Bricolage Grotesque',sans-serif;border:2px solid #071633;box-shadow:0 8px 20px #0007}
+.svc-brand{position:absolute;z-index:6;top:16px;left:16px;background:#071633dd;border:1px solid #f6c453;color:#ffe9a8;border-radius:999px;padding:6px 10px;font-size:.66rem;font-weight:1000;letter-spacing:.13em}
+.svc-cta{position:absolute;z-index:6;left:16px;right:16px;bottom:16px;display:flex;align-items:center;justify-content:space-between;gap:10px;background:linear-gradient(90deg,#f6c453,#ffe9a8);color:#071633;border-radius:999px;padding:12px 16px;font-weight:1000;box-shadow:0 14px 28px #0008;animation:pulse 2.6s infinite}
+.svc-cta small{font-size:.72rem;letter-spacing:.08em}.svc-cta b{font-size:1rem;white-space:nowrap}
+.svc-chips{position:absolute;z-index:6;left:16px;right:16px;display:flex;gap:6px;flex-wrap:wrap}
+.svc-chips span{background:#071633d9;border:1px solid #f6c45388;color:#fff;border-radius:999px;padding:5px 9px;font-size:.72rem;font-weight:900;backdrop-filter:blur(4px)}
+/* Poster 1 Umrah arch */
+.svc-umrah{background:#071633}.svc-umrah img{inset:12px 12px auto;height:62%;width:calc(100% - 24px);border-radius:999px 999px 24px 24px;border:3px solid #f6c453;object-position:center 42%}
+.svc-umrah:before{content:"☾";position:absolute;z-index:4;right:18%;top:43%;font-size:54px;color:#ffe9a8;text-shadow:0 0 24px #f6c453;animation:bob 3.5s ease-in-out infinite alternate}
+.svc-umrah .svc-copy{position:absolute;z-index:6;left:18px;right:18px;bottom:118px;text-align:center}
+.svc-script{font-family:Georgia,serif;font-style:italic;color:#ffe9a8;font-size:clamp(1.15rem,3vw,1.7rem);text-shadow:0 3px 14px #000}
+.svc-giant{font:1000 clamp(3.4rem,9vw,6.2rem)/.82 'Bricolage Grotesque',sans-serif;letter-spacing:-.045em;background:linear-gradient(180deg,#fff6c9,#f6c453 48%,#9a6507);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 5px 0 #0008)}
+.svc-sub{font-weight:900;letter-spacing:.16em;font-size:.72rem;text-transform:uppercase;color:#dbeafe;margin-top:8px}
+.svc-umrah .svc-chips{bottom:76px;justify-content:center}
+/* Poster 2 Flights diagonal boarding pass */
+.svc-fly img{object-position:center}.svc-fly:before{content:"";position:absolute;z-index:2;inset:0;background:linear-gradient(180deg,#07163355 0,transparent 34%,transparent 48%,#071633f2 78%)}
+.svc-fly .route{position:absolute;z-index:4;left:8%;right:8%;top:24%;border-top:3px dashed #ffe9a8;transform:rotate(-8deg);filter:drop-shadow(0 3px 6px #000)}
+.svc-fly .route:after{content:"✈";position:absolute;right:-8px;top:-27px;font-size:38px;color:#f6c453;animation:flyx 3.8s ease-in-out infinite alternate}
+@keyframes flyx{to{transform:translate(-46px,10px) rotate(-8deg)}}
+.svc-fly .svc-copy{position:absolute;z-index:6;left:18px;right:18px;bottom:124px}
+.svc-outline{font:1000 clamp(4.6rem,12vw,8rem)/.75 'Bricolage Grotesque',sans-serif;color:transparent;-webkit-text-stroke:3px #fff;letter-spacing:-.05em;text-shadow:0 10px 30px #0005}
+.svc-fly .svc-giant{font-size:clamp(3rem,8vw,5.4rem);margin-top:-8px}
+.svc-fly .svc-sub{color:#ffe9a8}
+.svc-fly .svc-chips{bottom:78px}
+.svc-fly .pass-stub{position:absolute;z-index:6;right:16px;top:70px;writing-mode:vertical-rl;background:#fff;color:#071633;border-radius:12px;padding:12px 7px;font-size:.68rem;font-weight:1000;letter-spacing:.18em;border-left:3px dashed #d9a441}
+@media(max-width:640px){.svc-head{display:block}.svc-note{margin-top:10px}.svc-grid{gap:12px}.svc-poster{border-radius:20px;aspect-ratio:4/5.6}.svc-brand{font-size:.52rem;left:9px;top:10px;padding:5px 7px}.svc-num{width:34px;height:34px;right:9px;top:9px}.svc-giant{font-size:2.55rem}.svc-outline{font-size:3.6rem;-webkit-text-stroke-width:2px}.svc-fly .svc-giant{font-size:2.25rem}.svc-script{font-size:1rem}.svc-sub{font-size:.56rem;letter-spacing:.1em}.svc-chips{left:9px;right:9px;gap:4px}.svc-chips span{font-size:.58rem;padding:4px 6px}.svc-cta{left:9px;right:9px;bottom:10px;padding:9px 10px}.svc-cta small{display:none}.svc-cta b{font-size:.78rem}.svc-umrah .svc-copy{bottom:104px;left:9px;right:9px}.svc-umrah .svc-chips{bottom:62px}.svc-fly .svc-copy{bottom:108px;left:12px;right:12px}.svc-fly .svc-chips{bottom:64px}.svc-fly .pass-stub{top:58px;right:9px}}
+@media(prefers-reduced-motion:reduce){.svc-poster:after,.svc-cta,.svc-umrah:before,.svc-fly .route:after{animation:none}.svc-poster img{transition:none}}
+
+/* v6 QC fix mobile large posters */
+@media(max-width:640px){
+.svc-grid{grid-template-columns:1fr;gap:18px}
+.svc-poster{aspect-ratio:4/4.75;border-radius:26px}
+.svc-brand{font-size:.66rem;left:14px;top:14px;padding:6px 10px}
+.svc-num{width:44px;height:44px;right:14px;top:14px}
+.svc-giant{font-size:4.35rem}.svc-outline{font-size:5.8rem}.svc-fly .svc-giant{font-size:3.65rem}
+.svc-script{font-size:1.45rem}.svc-sub{font-size:.72rem}
+.svc-chips{left:16px;right:16px;gap:6px}.svc-chips span{font-size:.74rem;padding:5px 9px}
+.svc-cta{left:16px;right:16px;bottom:16px;padding:12px 16px}.svc-cta small{display:block}.svc-cta b{font-size:1rem}
+.svc-umrah .svc-copy{bottom:122px;left:16px;right:16px}.svc-umrah .svc-chips{bottom:78px}
+.svc-fly .svc-copy{bottom:126px;left:18px;right:58px}.svc-fly .svc-chips{bottom:80px;right:58px}
+.svc-fly .pass-stub{top:74px;right:14px;font-size:.62rem;padding:12px 6px}
+.svc-umrah:before{right:13%;top:38%}
+}
+.svc-fly .svc-copy{right:64px}.svc-fly .svc-chips{right:64px}
+
+@media(max-width:640px){.svc-giant{font-size:16.5vw}.svc-outline{font-size:21vw}.svc-fly .svc-giant{font-size:13.8vw}.svc-sub{font-size:2.85vw;white-space:nowrap}.svc-cta small{white-space:nowrap}.svc-cta b{white-space:nowrap;font-size:.95rem}}
+@media(max-width:640px){.svc-fly .svc-copy{bottom:154px}}
+/* v7 poster2 attractive redo + whole-card click rule */
+.svc-poster{cursor:pointer;-webkit-tap-highlight-color:transparent}
+.svc-poster>*{pointer-events:none}
+.svc-fly{border-width:3px;background:#071633}
+.svc-fly img{transform:scale(1.08);object-position:center 38%;filter:saturate(1.25) contrast(1.05)}
+.svc-fly:hover img,.svc-fly:focus-visible img{transform:scale(1.16) rotate(-.6deg)}
+.svc-fly:before{background:radial-gradient(circle at 78% 18%,#ffe9a899,transparent 26%),linear-gradient(180deg,#07163366 0,transparent 30%,transparent 42%,#071633f5 76%)}
+.sunburst{position:absolute;z-index:3;width:360px;height:360px;right:-130px;top:-130px;border-radius:50%;background:repeating-conic-gradient(from 0deg,#f6c45355 0 7deg,transparent 7deg 16deg);mask:radial-gradient(circle,transparent 0 28%,#000 29% 68%,transparent 70%);animation:spinSlow 24s linear infinite}
+@keyframes spinSlow{to{transform:rotate(360deg)}}
+.stamp{position:absolute;z-index:7;left:16px;top:64px;transform:rotate(-9deg);border:3px double #ffe9a8;color:#ffe9a8;border-radius:12px;padding:7px 10px;text-align:center;font:1000 .72rem/1.05 'Bricolage Grotesque',sans-serif;letter-spacing:.14em;background:#07163366;backdrop-filter:blur(3px);box-shadow:0 10px 24px #0007}
+.cloud{position:absolute;z-index:4;background:#fff;border-radius:999px;opacity:.92;filter:drop-shadow(0 10px 18px #07163366);animation:drift 5s ease-in-out infinite alternate}
+.cloud:before,.cloud:after{content:"";position:absolute;background:#fff;border-radius:50%}
+.c1{width:118px;height:30px;left:-28px;top:38%}.c1:before{width:52px;height:52px;left:20px;top:-28px}.c1:after{width:38px;height:38px;right:16px;top:-18px}
+.c2{width:92px;height:24px;right:-24px;top:52%;animation-delay:-2s}.c2:before{width:42px;height:42px;left:16px;top:-22px}.c2:after{width:30px;height:30px;right:12px;top:-14px}
+@keyframes drift{to{transform:translateX(18px)}}
+.ticket-notch{position:absolute;z-index:7;width:34px;height:34px;border-radius:50%;background:#071633;border:2px solid #f6c453;top:58%}
+.n1{left:-19px}.n2{right:-19px}
+.svc-fly .route{top:29%;left:12%;right:16%;border-top-width:4px;transform:rotate(-13deg)}
+.svc-fly .route:after{font-size:52px;top:-36px;text-shadow:0 0 22px #f6c453,0 6px 12px #000}
+.fly-script{transform:rotate(-3deg);margin-bottom:2px;color:#071633;font-weight:900;text-shadow:0 1px 0 #ffe9a8,0 3px 12px #fff}
+.svc-fly .svc-outline{transform:rotate(-2deg);text-shadow:0 14px 34px #0009}
+.svc-fly .svc-giant{transform:rotate(-1deg)}
+.svc-fly .svc-cta{background:linear-gradient(90deg,#25d366,#b7f7c9 55%,#f6c453)}
+@media(max-width:640px){.stamp{left:12px;top:58px}.sunburst{width:280px;height:280px}.fly-script{font-size:1.05rem;margin-left:54px}.svc-fly .svc-copy{bottom:118px}.svc-fly .svc-chips{bottom:72px}}
+@media(prefers-reduced-motion:reduce){.sunburst,.cloud{animation:none}}
+
+/* v8 pin-level anatomy */
+.svcwall{background:#f7ead2}
+.svc-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:980px;margin:auto}
+.pin{position:relative;display:block;aspect-ratio:4/5.35;border-radius:26px;overflow:hidden;background:radial-gradient(circle at 50% 0,#fffaf0,#f7ead2 62%);color:#0b2450;text-decoration:none;box-shadow:0 28px 60px #7c4a1233;border:1px solid #e8d3ae;cursor:pointer;isolation:isolate}
+.pin>*{pointer-events:none}
+.pin:before{content:"";position:absolute;inset:14px;border:1.5px solid #e0782033;border-radius:18px;z-index:1}
+.pin-top{position:relative;z-index:3;text-align:center;padding:26px 18px 0}
+.pin-eyebrow{font-family:"Segoe Script","Brush Script MT",cursive;color:#e86a10;font-size:clamp(1.3rem,3vw,2rem);font-weight:700;transform:rotate(-2deg)}
+.pin-giant{font-size:clamp(3.2rem,8.5vw,5.6rem);line-height:.92;font-weight:1000;letter-spacing:-.03em;color:#0b2450;text-transform:uppercase}
+.pin-giant i{font-style:normal;color:#e86a10}
+.pin-sub{font-weight:800;letter-spacing:.22em;font-size:.68rem;color:#8a5a2a;text-transform:uppercase;margin-top:6px}
+.pin-stage{position:relative;z-index:2;height:46%;margin-top:8px}
+.pin-hero{position:absolute;left:50%;top:0;transform:translateX(-50%);width:56%;height:112%;object-fit:cover;border-radius:160px 160px 22px 22px;box-shadow:0 24px 44px #0b245055;filter:saturate(1.12)}
+.pin-hero2{position:absolute;left:50%;top:6%;transform:translateX(-50%) scale(1.06);width:62%;height:104%;object-fit:cover;border-radius:160px 160px 22px 22px;opacity:.28;filter:blur(2px) saturate(1.3)}
+.pin-proof{position:absolute;top:16%;width:21%;font-size:.72rem;font-weight:900;line-height:1.25;color:#0b2450}
+.pin-proof small{display:block;font-weight:700;color:#7a5a34;margin-top:3px}
+.pin-proof:before{content:"";display:block;width:26px;height:4px;border-radius:4px;background:#e86a10;margin-bottom:7px}
+.pl{left:6%}.pr{right:6%;text-align:right}.pr:before{margin-left:auto}
+.pin-benefits{position:relative;z-index:4;margin:-4% 7% 0;background:#fff;border-radius:20px;box-shadow:0 18px 38px #0b24502b;display:grid;grid-template-columns:repeat(3,1fr);padding:16px 8px 13px;text-align:center}
+.pin-benefits div+div{border-left:1px solid #f0dfc2}
+.pin-benefits b{display:block;font-size:1.25rem}
+.pin-benefits span{font-size:.68rem;font-weight:900;color:#0b2450;text-transform:uppercase;letter-spacing:.04em}
+.pin-benefits small{display:block;font-size:.62rem;color:#8a6a44;font-weight:700;margin-top:2px}
+.pin-foot{position:absolute;z-index:4;left:0;right:0;bottom:0;background:#0b2450;color:#fff;display:flex;justify-content:space-between;align-items:center;padding:13px 18px}
+.pin-foot b{letter-spacing:.08em;font-size:.8rem}.pin-foot b i{color:#f59e0b;font-style:normal}
+.pin-foot span{font-size:.72rem;font-weight:800;color:#ffd9a8}
+.pin-cta{position:absolute;z-index:5;right:16px;bottom:52px;background:#25d366;color:#06351a;font-weight:1000;font-size:.72rem;padding:8px 12px;border-radius:999px;box-shadow:0 10px 22px #25d36666;animation:bob 2.6s ease-in-out infinite alternate}
+.pin:hover .pin-hero{transform:translateX(-50%) scale(1.045)}
+.pin-hero{transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+@media(max-width:700px){.svc-grid{grid-template-columns:1fr;max-width:460px}.pin-giant{font-size:16vw}.pin-eyebrow{font-size:1.55rem}}
+@media(prefers-reduced-motion:reduce){.pin-cta{animation:none}.pin-hero{transition:none}}
+
+.pin{aspect-ratio:4/6.05}.pin-giant{font-size:clamp(2.5rem,6.5vw,4.4rem)}.pin-stage{height:42%}.pin-eyebrow{font-style:italic}
+.pin-benefits{margin-top:2%;padding:18px 8px 16px}.pin-cta{bottom:64px;right:50%;transform:translateX(50%)}
+.pin-foot{padding:15px 18px}
+.pin-cta{display:none}.pin-foot span:before{content:'💬 Tap anywhere • '}
+.pin-foot{flex-wrap:nowrap;gap:8px}.pin-foot b{white-space:nowrap;font-size:.72rem}.pin-foot span{white-space:nowrap;font-size:.62rem}
 </style>
 </head>
 <body>
@@ -176,6 +299,83 @@ body{background:#f8fbff}header{background:#071633f2;border-bottom:3px solid #d9a
 </div>
 <div class="orbit" aria-hidden="true"><div class="plane"><span>✈</span></div><span class="stamp" style="top:12%;left:-4%;color:#071633">Your Visa</span><span class="stamp" style="bottom:14%;right:-4%;color:#8a5a08;animation-delay:1s">Our Service</span></div>
 </div><div class="goldline"></div></div>
+
+<section id="services" class="svcwall"><div class="wrap">
+<div class="svc-head"><div><p class="svc-kick">✦ Har service, apna poster</p><h2>Worth the <em>journey.</em></h2></div><p class="svc-note">Card par kahin bhi tap karein — attractive query seedha CEO Moon Mirza ke WhatsApp par ready, koi extra sawal nahi.</p></div>
+<div class="svc-grid">
+<a class="pin reveal-p" target="_blank" rel="noopener" aria-label="WhatsApp query UMR<i>AH</i>" href="https://wa.me/923157855951?text=Assalamualaikum%20Moon%20Mirza%20Sahib%2C%20main%20Fast%20Consultant%20se%20Umrah%20package%20ki%20details%20lena%20chahta%20hoon.%20Please%20Makkah%2FMadinah%20hotel%2C%20visa%2C%20transport%20aur%20available%20dates%20guide%20kar%20dein.%20Shukriya.">
+<div class="pin-top"><div class="pin-eyebrow">Safar-e-Ibadat</div><div class="pin-giant">UMR<i>AH</i></div><div class="pin-sub">Makkah • Madinah • Ziyarah</div></div>
+<div class="pin-stage"><img class="pin-hero2" src="assets/svc-umrah.webp" alt="" aria-hidden="true" loading="lazy"><img class="pin-hero" src="assets/svc-umrah.webp" alt="Masjid Nabawi Madinah" loading="lazy" decoding="async">
+<div class="pin-proof pl">Visa + Hotel<small>package guidance</small></div><div class="pin-proof pr">Transport<small>airport to hotel</small></div></div>
+<div class="pin-benefits"><div><b>🛂</b><span>Visa</span><small>file ready</small></div><div><b>🏨</b><span>Hotels</span><small>Makkah/Madinah</small></div><div><b>🚌</b><span>Transport</span><small>ziyarah help</small></div></div><span class="pin-cta">💬 Tap — Ask CEO</span>
+<div class="pin-foot"><b>FAST <i>CONSULTANT</i></b><span>☎ +92 315 7855951</span></div></a>
+<a class="pin reveal-p" target="_blank" rel="noopener" aria-label="WhatsApp query FLI<i>GHTS</i>" href="https://wa.me/923157855951?text=Assalamualaikum%20Moon%20Mirza%20Sahib%2C%20mujhe%20flight%20ticket%20ki%20best%20available%20option%20chahiye.%20Please%20route%2C%20date%20aur%20baggage%20ke%20hisaab%20se%20guide%20kar%20dein.%20Shukriya.">
+<div class="pin-top"><div class="pin-eyebrow">Your seat is calling</div><div class="pin-giant">FLI<i>GHTS</i></div><div class="pin-sub">Domestic • International</div></div>
+<div class="pin-stage"><img class="pin-hero2" src="assets/svc-fly.webp" alt="" aria-hidden="true" loading="lazy"><img class="pin-hero" src="assets/svc-fly.webp" alt="Airplane wing above clouds" loading="lazy" decoding="async">
+<div class="pin-proof pl">Best route<small>date ke hisaab se</small></div><div class="pin-proof pr">Baggage<small>clear guidance</small></div></div>
+<div class="pin-benefits"><div><b>✈️</b><span>Tickets</span><small>domestic/intl</small></div><div><b>📅</b><span>Date Change</span><small>help available</small></div><div><b>🧳</b><span>Baggage</span><small>guide first</small></div></div><span class="pin-cta">💬 Tap — Ask CEO</span>
+<div class="pin-foot"><b>FAST <i>CONSULTANT</i></b><span>☎ +92 315 7855951</span></div></a>
+<a class="pin reveal-p" target="_blank" rel="noopener" aria-label="WhatsApp query VISAFILE" href="https://wa.me/923157855951?text=Assalamualaikum%20Moon%20Mirza%20Sahib%2C%20mujhe%20visa%20file%20preparation%20ki%20details%20chahiye.%20Please%20documents%2C%20process%20aur%20appointment%20guidance%20kar%20dein.%20Shukriya.">
+<div class="pin-top"><div class="pin-eyebrow">File ready, tension khatam</div><div class="pin-giant">VISA<i>FILE</i></div><div class="pin-sub">Documents - Guidance</div></div>
+<div class="pin-stage"><img class="pin-hero2" src="assets/svc-visa.webp" alt="" aria-hidden="true" loading="lazy"><img class="pin-hero" src="assets/svc-visa.webp" alt="VISAFILE service" loading="lazy" decoding="async">
+<div class="pin-proof pl">Visa documents<small>checklist first</small></div><div class="pin-proof pr">Appointment<small>slot help</small></div></div>
+<div class="pin-benefits"><div><b>🛂</b><span>Documents</span><small>checklist</small></div><div><b>📁</b><span>File Prep</span><small>step by step</small></div><div><b>📅</b><span>Appointment</span><small>guidance</small></div></div>
+<div class="pin-foot"><b>FAST <i>CONSULTANT</i></b><span>+92 315 7855951</span></div></a>
+<a class="pin reveal-p" target="_blank" rel="noopener" aria-label="WhatsApp query HOTELS" href="https://wa.me/923157855951?text=Assalamualaikum%20Moon%20Mirza%20Sahib%2C%20mujhe%20hotel%20booking%20ki%20details%20chahiye.%20Please%20city%2C%20dates%20aur%20budget%20ke%20hisaab%20se%20options%20guide%20kar%20dein.%20Shukriya.">
+<div class="pin-top"><div class="pin-eyebrow">Stay sorted, sukoon pakka</div><div class="pin-giant">HOT<i>ELS</i></div><div class="pin-sub">Domestic - International</div></div>
+<div class="pin-stage"><img class="pin-hero2" src="assets/svc-hotel.webp" alt="" aria-hidden="true" loading="lazy"><img class="pin-hero" src="assets/svc-hotel.webp" alt="HOTELS service" loading="lazy" decoding="async">
+<div class="pin-proof pl">Hotel booking<small>area guidance</small></div><div class="pin-proof pr">Location<small>nearby help</small></div></div>
+<div class="pin-benefits"><div><b>🏨</b><span>Hotels</span><small>booking help</small></div><div><b>📍</b><span>Location</span><small>area guide</small></div><div><b>🛏️</b><span>Rooms</span><small>options</small></div></div>
+<div class="pin-foot"><b>FAST <i>CONSULTANT</i></b><span>+92 315 7855951</span></div></a>
+<a class="pin reveal-p" target="_blank" rel="noopener" aria-label="WhatsApp query TOURS" href="https://wa.me/923157855951?text=Assalamualaikum%20Moon%20Mirza%20Sahib%2C%20mujhe%20tour%20package%20ki%20details%20chahiye.%20Please%20places%2C%20dates%20aur%20included%20services%20guide%20kar%20dein.%20Shukriya.">
+<div class="pin-top"><div class="pin-eyebrow">Ghoomo, plan hamara</div><div class="pin-giant">TOU<i>RS</i></div><div class="pin-sub">Group - Family - Custom</div></div>
+<div class="pin-stage"><img class="pin-hero2" src="assets/svc-tours.webp" alt="" aria-hidden="true" loading="lazy"><img class="pin-hero" src="assets/svc-tours.webp" alt="TOURS service" loading="lazy" decoding="async">
+<div class="pin-proof pl">Tour planning<small>route guidance</small></div><div class="pin-proof pr">Places<small>best spots</small></div></div>
+<div class="pin-benefits"><div><b>🧭</b><span>Itinerary</span><small>day plan</small></div><div><b>🚌</b><span>Transport</span><small>guidance</small></div><div><b>👨‍👩‍👧</b><span>Family</span><small>friendly</small></div></div>
+<div class="pin-foot"><b>FAST <i>CONSULTANT</i></b><span>+92 315 7855951</span></div></a>
+<a class="pin reveal-p" target="_blank" rel="noopener" aria-label="WhatsApp query INSURANCE" href="https://wa.me/923157855951?text=Assalamualaikum%20Moon%20Mirza%20Sahib%2C%20mujhe%20travel%20and%20health%20insurance%20ki%20details%20chahiye.%20Please%20cover%20aur%20process%20guide%20kar%20dein.%20Shukriya.">
+<div class="pin-top"><div class="pin-eyebrow">Safar safe, dil mutmain</div><div class="pin-giant">INSUR<i>ANCE</i></div><div class="pin-sub">Travel - Health</div></div>
+<div class="pin-stage"><img class="pin-hero2" src="assets/hero.webp" alt="" aria-hidden="true" loading="lazy"><img class="pin-hero" src="assets/hero.webp" alt="INSURANCE service" loading="lazy" decoding="async">
+<div class="pin-proof pl">Travel cover<small>guidance first</small></div><div class="pin-proof pr">Health<small>support info</small></div></div>
+<div class="pin-benefits"><div><b>🛡️</b><span>Travel</span><small>insurance</small></div><div><b>❤️</b><span>Health</span><small>cover info</small></div><div><b>📄</b><span>Policy</span><small>details</small></div></div>
+<div class="pin-foot"><b>FAST <i>CONSULTANT</i></b><span>+92 315 7855951</span></div></a>
+<a class="pin reveal-p" target="_blank" rel="noopener" aria-label="WhatsApp query EMBASSY" href="https://wa.me/923157855951?text=Assalamualaikum%20Moon%20Mirza%20Sahib%2C%20mujhe%20embassy%20/%20VFS%20appointment%20ki%20details%20chahiye.%20Please%20process%20aur%20available%20guidance%20kar%20dein.%20Shukriya.">
+<div class="pin-top"><div class="pin-eyebrow">Slot ki tension khatam</div><div class="pin-giant">EMB<i>ASSY</i></div><div class="pin-sub">VFS - Appointments</div></div>
+<div class="pin-stage"><img class="pin-hero2" src="assets/uk.webp" alt="" aria-hidden="true" loading="lazy"><img class="pin-hero" src="assets/uk.webp" alt="EMBASSY service" loading="lazy" decoding="async">
+<div class="pin-proof pl">Appointment<small>guidance</small></div><div class="pin-proof pr">Documents<small>ready rakhein</small></div></div>
+<div class="pin-benefits"><div><b>🏛️</b><span>Embassy</span><small>appointments</small></div><div><b>🗂️</b><span>VFS</span><small>guidance</small></div><div><b>⏰</b><span>Slots</span><small>updates</small></div></div>
+<div class="pin-foot"><b>FAST <i>CONSULTANT</i></b><span>+92 315 7855951</span></div></a>
+<a class="pin reveal-p" target="_blank" rel="noopener" aria-label="WhatsApp query TRANSLATE" href="https://wa.me/923157855951?text=Assalamualaikum%20Moon%20Mirza%20Sahib%2C%20mujhe%20translation%20and%20attestation%20ki%20details%20chahiye.%20Please%20documents%20aur%20process%20guide%20kar%20dein.%20Shukriya.">
+<div class="pin-top"><div class="pin-eyebrow">Documents, done right</div><div class="pin-giant">TRANS<i>LATE</i></div><div class="pin-sub">Translation - Attestation</div></div>
+<div class="pin-stage"><img class="pin-hero2" src="assets/italy.webp" alt="" aria-hidden="true" loading="lazy"><img class="pin-hero" src="assets/italy.webp" alt="TRANSLATE service" loading="lazy" decoding="async">
+<div class="pin-proof pl">Translation<small>clear wording</small></div><div class="pin-proof pr">Attestation<small>step guidance</small></div></div>
+<div class="pin-benefits"><div><b>🌐</b><span>Translation</span><small>documents</small></div><div><b>✅</b><span>Attestation</span><small>guidance</small></div><div><b>📜</b><span>Certificates</span><small>help</small></div></div>
+<div class="pin-foot"><b>FAST <i>CONSULTANT</i></b><span>+92 315 7855951</span></div></a>
+<a class="pin reveal-p" target="_blank" rel="noopener" aria-label="WhatsApp query DOMESTIC" href="https://wa.me/923157855951?text=Assalamualaikum%20Moon%20Mirza%20Sahib%2C%20mujhe%20domestic%20tour%20ki%20details%20chahiye.%20Please%20places%2C%20dates%20aur%20package%20guidance%20kar%20dein.%20Shukriya.">
+<div class="pin-top"><div class="pin-eyebrow">Pakistan ghoomo style se</div><div class="pin-giant">DOM<i>ESTIC</i></div><div class="pin-sub">Tours - Hotels - Transport</div></div>
+<div class="pin-stage"><img class="pin-hero2" src="assets/svc-tours.webp" alt="" aria-hidden="true" loading="lazy"><img class="pin-hero" src="assets/svc-tours.webp" alt="DOMESTIC service" loading="lazy" decoding="async">
+<div class="pin-proof pl">Domestic tours<small>family plan</small></div><div class="pin-proof pr">Hotels<small>stay help</small></div></div>
+<div class="pin-benefits"><div><b>🏔️</b><span>Tours</span><small>Pakistan</small></div><div><b>🏨</b><span>Hotels</span><small>booking</small></div><div><b>🚌</b><span>Transport</span><small>guidance</small></div></div>
+<div class="pin-foot"><b>FAST <i>CONSULTANT</i></b><span>+92 315 7855951</span></div></a>
+<a class="pin reveal-p" target="_blank" rel="noopener" aria-label="WhatsApp query WORLD" href="https://wa.me/923157855951?text=Assalamualaikum%20Moon%20Mirza%20Sahib%2C%20mujhe%20international%20tour%20ki%20details%20chahiye.%20Please%20destination%2C%20dates%20aur%20package%20guidance%20kar%20dein.%20Shukriya.">
+<div class="pin-top"><div class="pin-eyebrow">Duniya aapki muntazir</div><div class="pin-giant">WOR<i>LD</i></div><div class="pin-sub">International Tours</div></div>
+<div class="pin-stage"><img class="pin-hero2" src="assets/dubai.webp" alt="" aria-hidden="true" loading="lazy"><img class="pin-hero" src="assets/dubai.webp" alt="WORLD service" loading="lazy" decoding="async">
+<div class="pin-proof pl">World tours<small>route plan</small></div><div class="pin-proof pr">Visa help<small>guidance</small></div></div>
+<div class="pin-benefits"><div><b>🌍</b><span>Destinations</span><small>worldwide</small></div><div><b>✈️</b><span>Flights</span><small>options</small></div><div><b>🏨</b><span>Hotels</span><small>stay</small></div></div>
+<div class="pin-foot"><b>FAST <i>CONSULTANT</i></b><span>+92 315 7855951</span></div></a>
+<a class="pin reveal-p" target="_blank" rel="noopener" aria-label="WhatsApp query STUDY" href="https://wa.me/923157855951?text=Assalamualaikum%20Moon%20Mirza%20Sahib%2C%20mujhe%20study%20visa%20guidance%20chahiye.%20Please%20country%2C%20documents%20aur%20process%20guide%20kar%20dein.%20Shukriya.">
+<div class="pin-top"><div class="pin-eyebrow">Parhai ka sapna, sahi raasta</div><div class="pin-giant">STU<i>DY</i></div><div class="pin-sub">Study Visa Guidance</div></div>
+<div class="pin-stage"><img class="pin-hero2" src="assets/canada.webp" alt="" aria-hidden="true" loading="lazy"><img class="pin-hero" src="assets/canada.webp" alt="STUDY service" loading="lazy" decoding="async">
+<div class="pin-proof pl">Study visa<small>file guidance</small></div><div class="pin-proof pr">Documents<small>checklist</small></div></div>
+<div class="pin-benefits"><div><b>🎓</b><span>Study</span><small>visa file</small></div><div><b>📁</b><span>Documents</span><small>checklist</small></div><div><b>🏫</b><span>Country</span><small>guidance</small></div></div>
+<div class="pin-foot"><b>FAST <i>CONSULTANT</i></b><span>+92 315 7855951</span></div></a>
+<a class="pin reveal-p" target="_blank" rel="noopener" aria-label="WhatsApp query SCHENGEN" href="https://wa.me/923157855951?text=Assalamualaikum%20Moon%20Mirza%20Sahib%2C%20mujhe%20Schengen%20visa%20ki%20details%20chahiye.%20Please%20country%2C%20documents%20aur%20appointment%20guidance%20kar%20dein.%20Shukriya.">
+<div class="pin-top"><div class="pin-eyebrow">Europe ka darwaza</div><div class="pin-giant">SCHEN<i>GEN</i></div><div class="pin-sub">Italy - Spain - Germany</div></div>
+<div class="pin-stage"><img class="pin-hero2" src="assets/europe.webp" alt="" aria-hidden="true" loading="lazy"><img class="pin-hero" src="assets/europe.webp" alt="SCHENGEN service" loading="lazy" decoding="async">
+<div class="pin-proof pl">Schengen visa<small>file guidance</small></div><div class="pin-proof pr">Countries<small>multiple</small></div></div>
+<div class="pin-benefits"><div><b>🇪🇺</b><span>Schengen</span><small>visa file</small></div><div><b>🛂</b><span>Documents</span><small>checklist</small></div><div><b>📅</b><span>Appointment</span><small>guidance</small></div></div>
+<div class="pin-foot"><b>FAST <i>CONSULTANT</i></b><span>+92 315 7855951</span></div></a>
+</div></div></section>
 <section id="book" class="band"><div class="wrap">
 <h2>Where can we help you go?</h2><p>Choose a service, fill in your plan and send it on WhatsApp.</p>
 <div class="tabs" id="tabs" role="tablist" aria-label="Services"></div>
